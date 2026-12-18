@@ -17,7 +17,7 @@ document.addEventListener("DOMContentLoaded", function (e) {
       i = j + 1;
       if (heading) {
         var anchor = document.createElement("a");
-        anchor.id = i;
+        anchor.id = heading.innerHTML;
         table.innerHTML += "<colgroup>";
         if (numbered == "true") {
           table.innerHTML += i + " - ";

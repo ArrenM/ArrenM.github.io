@@ -1,8 +1,8 @@
 var navlinks = {
-  Home: "index.html",
-  About: "about.html",
-  "On Transformers": "transformers/index.html",
-  "Disclaimers and Copyright": "disclaimer.html",
+  Home: "./index.html",
+  About: "./about.html",
+  "On Transformers": "./transformers/index.html",
+  "Disclaimers and Copyright": "./disclaimer.html",
 };
 
 var loc = window.location.pathname.toLowerCase().split("/");
