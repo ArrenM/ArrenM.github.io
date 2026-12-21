@@ -1,22 +1,69 @@
 <head>
   <link rel="stylesheet" href="css/main.css" />
   <link rel="icon" type="image/x-icon" href="images/2020-arrenShibaV2.jpg" />
-  <title>Customize | ArrenM.github.io</title>
+  <title>Accessibility and Customization | ArrenM.github.io</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 </head>
 <body>
   <script src="js/main.js"></script>
-  <h1>Customize</h1>
+  <h1>Accessibility and Customization</h1>
 
   <div id="inputs"></div>
 
-  <div id="buttons">
-    <button onclick="save()">Save</button>
-    <button onclick="setToPreset(presets.main)">Default</button>
-    <button onclick="setToPreset(presets.light)">Light</button>
+  <div id="presets">Presets:</div>
+
+  <div>
+    <button onclick="save()">Save and Apply</button>
   </div>
 
+  <footer>
+    OpenDyslexic font from
+    <a href="https://opendyslexic.org/">opendyslexic.org</a>
+  </footer>
+
   <script>
+    var presets = {
+      Default: {
+        "--main-bg": "#333333",
+        "--text-color": "#ffffff",
+        "--int-link": "#aaffff",
+        "--ext-link": "#00ffff",
+        "--font-family": "Arial",
+        "--font-family-custom": "none",
+        "--font-size": 20,
+      },
+      Light: {
+        "--main-bg": "#ffffff",
+        "--text-color": "#000000",
+        "--int-link": "#003333",
+        "--ext-link": "#0000ff",
+      },
+      Darker: {
+        "--main-bg": "#000000",
+        "--text-color": "#7070b0",
+      },
+      Computah: {
+        "--main-bg": "#000000",
+        "--text-color": "#00ff00",
+        "--int-link": "#ffff00",
+        "--ext-link": "#ff0000",
+        "--font-family": "Courier New",
+      },
+      Fancy: {
+        "--main-bg": "#ffffdd",
+        "--text-color": "#333333",
+        "--int-link": "#555555",
+        "--ext-link": "#777777",
+        "--font-family-custom": "Brush Script MT",
+      },
+      Bad: {
+        "--main-bg": "#00ff00",
+        "--text-color": "#ff0000",
+        "--int-link": "#ffff00",
+        "--ext-link": "#00ffff",
+      },
+    };
+
     for (o in options) {
       var div = document.createElement("div");
       document.getElementById("inputs").appendChild(div);
@@ -24,16 +71,40 @@
       label.innerHTML = options[o].name + ": ";
       label.htmlFor = o;
       div.appendChild(label);
-      var input = document.createElement("input");
-      input.type = options[o].type;
+      var input;
+      if (options[o].type == "select") {
+        input = document.createElement("select");
+        for (s of options[o].selectOptions) {
+          var sO = document.createElement("option");
+          sO.value = s;
+          sO.innerHTML = s;
+          sO.style = "font-family:" + s;
+          input.appendChild(sO);
+        }
+      } else {
+        input = document.createElement("input");
+        input.type = options[o].type;
+      }
       input.id = o;
       div.appendChild(input);
     }
+
+    for (p in presets) {
+      var button = document.createElement("button");
+      document.getElementById("presets").appendChild(button);
+      button.outerHTML =
+        '<button onclick=setToPreset(presets["' + p + '"])>' + p + "</button>";
+    }
+
     load();
 
     function load() {
       for (o in options) {
-        document.getElementById(o).value = localStorage.getItem(o);
+        if (localStorage.getItem(o) != null) {
+          document.getElementById(o).value = localStorage.getItem(o);
+        } else {
+          document.getElementById(o).value = presets.Default[o];
+        }
       }
     }
 
@@ -44,26 +115,14 @@
       window.location.reload();
     }
 
-    var presets = {
-      main: {
-        "--main-bg": "#333333",
-        "--text-color": "white",
-        "--int-link": "#aaffff",
-        "--ext-link": "#00ffff",
-      },
-      light: {
-        "--main-bg": "white",
-        "--text-color": "black",
-        "--int-link": "#003333",
-        "--ext-link": "blue",
-      },
-    };
-
     function setToPreset(p) {
-      for (o in p) {
-        localStorage.setItem(o, p[o]);
+      for (o in presets.Default) {
+        if (p[o] != null) {
+          document.getElementById(o).value = p[o];
+        } else {
+          document.getElementById(o).value = presets.Default[o];
+        }
       }
-      window.location.reload();
     }
   </script>
 </body>

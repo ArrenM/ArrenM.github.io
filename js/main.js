@@ -2,7 +2,7 @@ var navlinks = {
   Home: "./index.html",
   About: "./about.html",
   "On Transformers": "./transformers/index.html",
-  Customize: "./customize.html",
+  "Accessibility and Customization": "./customize.html",
   "Disclaimers and Copyright": "./disclaimer.html",
 };
 
@@ -15,6 +15,7 @@ for (i = 0; i < depth; i++) {
 
 var topnav = document.createElement("nav");
 topnav.className = "topnav";
+topnav.innerHTML = "ArrenM.github.io";
 
 for (link in navlinks) {
   topnav.innerHTML +=
@@ -32,11 +33,34 @@ var options = {
   "--text-color": { type: "color", name: "Text color" },
   "--int-link": { type: "color", name: "Internal link color" },
   "--ext-link": { type: "color", name: "External link color" },
+  "--font-family": {
+    type: "select",
+    name: "Font Family",
+    selectOptions: ["Arial", "Courier New", "Georgia", "OpenDyslexic"],
+  },
+  "--font-family-custom": {
+    type: "text",
+    name: "Custom Font Family Override",
+  },
+  "--font-size": {
+    type: "number",
+    name: "Font Size",
+  },
 };
 
 document.addEventListener("DOMContentLoaded", function (e) {
-  for (o in options)
+  for (o in options) {
     if (window.localStorage.getItem(o) != null) {
       document.documentElement.style.setProperty(o, localStorage.getItem(o));
     }
+  }
+  if (
+    window.localStorage.getItem("--font-family-custom") != null &&
+    window.localStorage.getItem("--font-family-custom") != "none"
+  ) {
+    document.documentElement.style.setProperty(
+      "--font-family",
+      localStorage.getItem("--font-family-custom"),
+    );
+  }
 });
