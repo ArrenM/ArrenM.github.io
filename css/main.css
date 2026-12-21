@@ -1,11 +1,18 @@
+:root {
+  --main-bg: #333333;
+  --text-color: white;
+  --int-link: #aaffff;
+  --ext-link: #00ffff;
+}
+
 body {
-  background-color: #333333;
-  color: white;
+  background-color: var(--main-bg);
+  color: var(--text-color);
   font-size: 100%;
 }
 
 a {
-  color: #aaffff;
+  color: var(--int-link);
 }
 
 /* external links */
@@ -18,7 +25,7 @@ a[href]:not(
 a[href]:not(
     :where([href^="#"], [href^="javascript:" i], [href^="/"], [href^="."])
   ) {
-  color: #00ffff;
+  color: var(--ext-link);
 }
 
 /* tfwiki link */

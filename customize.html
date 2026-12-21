@@ -1,0 +1,69 @@
+<head>
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="icon" type="image/x-icon" href="images/2020-arrenShibaV2.jpg" />
+  <title>Customize | ArrenM.github.io</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+</head>
+<body>
+  <script src="js/main.js"></script>
+  <h1>Customize</h1>
+
+  <div id="inputs"></div>
+
+  <div id="buttons">
+    <button onclick="save()">Save</button>
+    <button onclick="setToPreset(presets.main)">Default</button>
+    <button onclick="setToPreset(presets.light)">Light</button>
+  </div>
+
+  <script>
+    for (o in options) {
+      var div = document.createElement("div");
+      document.getElementById("inputs").appendChild(div);
+      var label = document.createElement("label");
+      label.innerHTML = options[o].name + ": ";
+      label.htmlFor = o;
+      div.appendChild(label);
+      var input = document.createElement("input");
+      input.type = options[o].type;
+      input.id = o;
+      div.appendChild(input);
+    }
+    load();
+
+    function load() {
+      for (o in options) {
+        document.getElementById(o).value = localStorage.getItem(o);
+      }
+    }
+
+    function save() {
+      for (o in options) {
+        localStorage.setItem(o, document.getElementById(o).value);
+      }
+      window.location.reload();
+    }
+
+    var presets = {
+      main: {
+        "--main-bg": "#333333",
+        "--text-color": "white",
+        "--int-link": "#aaffff",
+        "--ext-link": "#00ffff",
+      },
+      light: {
+        "--main-bg": "white",
+        "--text-color": "black",
+        "--int-link": "#003333",
+        "--ext-link": "blue",
+      },
+    };
+
+    function setToPreset(p) {
+      for (o in p) {
+        localStorage.setItem(o, p[o]);
+      }
+      window.location.reload();
+    }
+  </script>
+</body>

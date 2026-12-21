@@ -2,6 +2,7 @@ var navlinks = {
   Home: "./index.html",
   About: "./about.html",
   "On Transformers": "./transformers/index.html",
+  Customize: "./customize.html",
   "Disclaimers and Copyright": "./disclaimer.html",
 };
 
@@ -24,5 +25,18 @@ for (link in navlinks) {
     link +
     "</a>\n";
 }
-
 document.body.appendChild(topnav);
+
+var options = {
+  "--main-bg": { type: "color", name: "Background color" },
+  "--text-color": { type: "color", name: "Text color" },
+  "--int-link": { type: "color", name: "Internal link color" },
+  "--ext-link": { type: "color", name: "External link color" },
+};
+
+document.addEventListener("DOMContentLoaded", function (e) {
+  for (o in options)
+    if (window.localStorage.getItem(o) != null) {
+      document.documentElement.style.setProperty(o, localStorage.getItem(o));
+    }
+});
