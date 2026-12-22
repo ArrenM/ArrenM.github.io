@@ -11,10 +11,16 @@
   --font-family: "Arial";
   --font-family-custom: "none";
   --font-size: 20;
+  --b-color: #ff6050;
 }
 
 * {
   font-family: var(--font-family);
+}
+
+b {
+  color: var(--b-color);
+  font-weight: bolder;
 }
 
 body {
@@ -23,8 +29,24 @@ body {
   font-size: var(--font-size);
 }
 
+figure {
+  margin: 1%;
+  padding: auto;
+  border-style: solid;
+}
+
+figure.quote {
+  padding: 0;
+  margin: auto;
+  border-style: none;
+}
+
 div {
   margin-top: 0.5%;
+}
+
+table {
+  font-size: var(--font-size);
 }
 
 button {
