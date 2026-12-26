@@ -29,18 +29,6 @@ body {
   font-size: var(--font-size);
 }
 
-figure {
-  margin: 1%;
-  padding: auto;
-  border-style: solid;
-}
-
-figure.quote {
-  padding: 0;
-  margin: auto;
-  border-style: none;
-}
-
 div {
   margin-top: 0.5%;
 }
@@ -121,7 +109,16 @@ footer {
   bottom: 15pt;
 }
 
-.series {
+.seriesname {
   font-size: 3em;
   font-weight: bolder;
+}
+
+.back {
+  background-color: var(--main-bg);
+}
+
+.article {
+  width: 90%;
+  margin: 0 auto;
 }
