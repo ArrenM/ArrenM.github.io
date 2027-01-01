@@ -1,5 +1,13 @@
 <head>
   <link rel="stylesheet" href="../../css/main.css" />
+  <link rel="stylesheet" href="../../css/essay.css" />
+  <style>
+    b {
+      text-decoration-line: underline;
+      text-decoration-style: double;
+    }
+  </style>
+
   <link
     rel="icon"
     type="image/x-icon"
@@ -7,29 +15,22 @@
   />
   <title>01 - Creation | The Matrix | On Transformers | ArrenM.github.io</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <style>
-    figure {
-      margin: 1%;
-      padding: auto;
-      border-style: solid;
-    }
-
-    figure.quote {
-      padding: 0;
-      margin: auto;
-      border-style: none;
-    }
-  </style>
 </head>
 <body>
   <script src="../../js/main.js"></script>
   <script src="../../js/contents.js" numbered="true"></script>
   <div class="article">
     <header class="seriesname">The Matrix</header>
-    <h1>01 - Creation</h1>
+    <figure style="float: right">
+      <img src="../images/brainstorm-buster_bed.jpg" height="50%" />
+      <figcaption>I too, have no idea how I do any of this</figcaption>
+    </figure>
 
-    <h2>Series Introduction</h2>
-    <div>
+    <h1>01 - Creation</h1>
+    <span style="font-size: larger">Published: 1 January, 2027</span>
+
+    <div class="section" id="Series Introduction" level="2">
+      <h2>Series Introduction</h2>
       <figure class="quote">
         <blockquote>
           The term <span style="font-weight: bold">Matrix</span> can refer to
@@ -83,862 +84,1220 @@
         <a href="https://tfwikicommunity.wordpress.com/reading-guides/marvel/"
           >this article</a
         >
-        by wadapan on the TFWiki community blog.
+        by wadapan on the TFWiki community blog. If you are familiar enough with
+        the material, feel free to skip through to
+        <a href="#Discussion and Analysis">Discussion and Analysis</a>.
       </p>
     </div>
 
-    <h2>We're Gonna Need a Longer Comic</h2>
-    <div>
-      <p>
-        The first use of the term "Matrix" in Transformers traces back to nearly
-        the beginning, on-sale March 19th 1985 came (US) issue 5 of Marvel
-        Comics'
-        <i>The Transformers</i>; "The New Order". First, Megatron swears "by the
-        Great Matrix", a remark that on its own doesn't really say much about
-        what the "Great Matrix" <i>is</i>. A couple of pages later in that
-        conversation, Shockwave reveals he believes that the Autobot leader
-        Optimus Prime possesses the "Creation Matrix". Megatron helpfully
-        provides exposition via thought bubble:
-        <figure>
-          <img
-            width="100%"
-            src="../images/the_new_order-creation_matrix.jpg"
-            alt="Megatron thinks: 'By the Divine Weld! The Creation Matrix is the computer program that allows its possessor to construct new Transformer life! Its power is the stuff of legends!
+    <div class="section" id="Material Overview" level="2">
+      <h2>Material Overview</h2>
+      <div class="section" id="We're Gonna Need a Longer Comic" level="3">
+        <h3>We're Gonna Need a Longer Comic</h3>
+        <p>
+          The first use of the term "Matrix" in Transformers traces back to
+          nearly the beginning, on-sale March 19th 1985 came (US) issue 5 of
+          Marvel Comics'
+          <i>The Transformers</i>; "The New Order". First, Megatron swears "by
+          the Great Matrix", a remark that on its own doesn't really say much
+          about what the "Great Matrix" <i>is</i>. A couple of pages later in
+          that conversation, Shockwave reveals he believes that the Autobot
+          leader Optimus Prime possesses the "Creation Matrix". Megatron
+          helpfully provides exposition via thought bubble:
+          <figure>
+            <img
+              width="100%"
+              src="../images/the_new_order-creation_matrix.jpg"
+              alt="Megatron thinks: 'By the Divine Weld! The Creation Matrix is the computer program that allows its possessor to construct new Transformer life! Its power is the stuff of legends!
       Shockwave, from off-panel, says: 'It is said once every ten millenia a new Autobot leader is chosen and encoded with the Matrix."
-          />
-          <figcaption></figcaption>
-        </figure>
-        After swearing by the, frankly quite ridiculous "Divine Weld", Megatron
-        describes the Creation Matrix as a "computer program" capable of
-        creating new Transformers. According to Shockwave, this program is given
-        to a new Autobot leader every 10 millenia (10,000 years). So it seems
-        that, fittingly for a robotic species, the "life" of a Transformer is
-        given by a computer program.
-        <figure style="float: right">
-          <img
-            src="../images/the_new_order-optimus_head.jpg"
-            height="30%"
-            alt="Optimus Prime's head, connected to a device that appears to be collecting some kind of energy from him."
-          />
+            />
+            <figcaption>
+              Here we see the classic retcon move of having characters refer to
+              something new as if it is a well-known legend.
+            </figcaption>
+          </figure>
+          After swearing by the, frankly quite ridiculous "Divine Weld",
+          Megatron describes the Creation Matrix as a "computer program" capable
+          of creating new Transformers. According to Shockwave, this program is
+          given to a new Autobot leader every 10 millenia (10,000 years). So it
+          seems that, fittingly for a robotic species, the "life" of a
+          Transformer is given by a computer program.
+          <figure style="float: right">
+            <img
+              src="../images/the_new_order-optimus_head.jpg"
+              height="30%"
+              alt="Optimus Prime's head, connected to a device that appears to be collecting some kind of energy from him."
+            />
+            <figcaption>
+              Really
+              <a href="https://tfwiki.net/wiki/Headmaster (technology)"
+                >a<em>head</em></a
+              >
+              of its time.
+            </figcaption>
+          </figure>
+          At the end of the issue, the Autobots' human friend Buster Witwicky
+          and Autobot doctor Ratchet return to the Autobots' ship the Ark, where
+          Buster finds all of the other Autobots but Optimus Prime have been
+          killed by Shockwave, with Optimus reduced to just a head. A large
+          cable seems to be pulling energy from his head into some kind of
+          cube-shaped device.
+        </p>
+
+        <p>
+          Initially a four-issue limited series, issue 5 had the task of
+          shifting things into an ongoing format. Part of that was figuring out
+          how to get new
+          <del>toys</del> characters into the story. In an interview with
+          <a href="https://www.bwtf.com">Ben's World of Transformers</a>, Bob
+          Budiansky, editor of issues 1-4 and writer of most of issues 5-55,
+          recalls:.
+        </p>
+        <figure class="quote">
+          <blockquote>
+            "My original intention was really to just...in looking at the
+            Transformers, they were all male, and I think there was a female
+            character in the movie. Obviously they didn't reproduce as organic
+            creatures might, yet new Transformers had to be created somehow and
+            I guess somewhere along the line I thought it'd be cool that Optimus
+            Prime was not just the leader of the Autobots, but I believe I made
+            him the possessor of the Creation Matrix. He had this gift of
+            creating new Transformers life. I never called him "God" or
+            anything, but I guess I put Transformers on a different level than
+            living creatures on our world. You could build a living Transformer
+            and program it to believe. I felt the Creation Matrix was a very
+            sophisticated program in that regard. I believe I made it an object
+            of the storyline where the Decepticons and Autobots are competing to
+            possess the Creation Matrix." - Bob Budiansky
+          </blockquote>
           <figcaption>
-            Really
-            <a href="https://tfwiki.net/wiki/Headmaster (technology)"
-              >a<em>head</em></a
-            >
-            of its time.
+            <cite>
+              <a href="https://www.bwtf.com/interviews/bb204/"
+                >Interviews: Bob Budiansky (February 2004)</a
+              >
+            </cite>
           </figcaption>
         </figure>
-        At the end of the issue, the Autobots' human friend Buster Witwicky and
-        Autobot doctor Ratchet return to the Autobots' ship the Ark, where
-        Buster finds all of the other Autobots but Optimus Prime have been
-        killed by Shockwave, with Optimus reduced to just a head. A large cable
-        seems to be pulling energy from his head into some kind of cube-shaped
-        device.
-      </p>
+        <p>
+          The gender and sex (or lack thereof) of Transformers will be
+          elaborated upon in later parts. It's a complicated subject to tackle.
+          For now, I'll take Budiansky at his word that the Transformers are all
+          "male". On the topic of the Transformers' creation on the other hand,
+          the first issue of the series states that while the origins of the
+          Transformers' home planet Cybertron itself were a mystery, the species
+          had evolved from "the interaction of naturally occurring gears, levers
+          and pulleys that miraculously brought forth sentient beings". This
+          theory (which would much later be dubbed "atechnogenesis") would
+          simply be dropped after the 4-issue mini-series, and has not been used
+          in much at all since then.
+        </p>
 
-      <p>
-        Initially a four-issue limited series, issue 5 had the task of shifting
-        things into an ongoing format. Part of that was figuring out how to get
-        new
-        <del>toys</del> characters into the story. In an interview with
-        <a href="https://www.bwtf.com">Ben's World of Transformers</a>, Bob
-        Budiansky, editor of issues 1-4 and writer of most of issues 5-55,
-        recalls:.
-      </p>
-      <figure class="quote">
-        <blockquote>
-          "My original intention was really to just...in looking at the
-          Transformers, they were all male, and I think there was a female
-          character in the movie. Obviously they didn't reproduce as organic
-          creatures might, yet new Transformers had to be created somehow and I
-          guess somewhere along the line I thought it'd be cool that Optimus
-          Prime was not just the leader of the Autobots, but I believe I made
-          him the possessor of the Creation Matrix. He had this gift of creating
-          new Transformers life. I never called him "God" or anything, but I
-          guess I put Transformers on a different level than living creatures on
-          our world. You could build a living Transformer and program it to
-          believe. I felt the Creation Matrix was a very sophisticated program
-          in that regard. I believe I made it an object of the storyline where
-          the Decepticons and Autobots are competing to possess the Creation
-          Matrix." - Bob Budiansky
-        </blockquote>
-        <figcaption>
-          <cite>
-            <a href="https://www.bwtf.com/interviews/bb204/"
-              >Interviews: Bob Budiansky (February 2004)</a
-            >
-          </cite>
-        </figcaption>
-      </figure>
-      <p>
-        The gender and sex (or lack thereof) of Transformers will be elaborated
-        upon in later parts. It's a complicated subject to tackle. For now, I'll
-        take Budiansky at his word that the Transformers are all "male". On the
-        topic of the Transformers' creation on the other hand, the first issue
-        of the series states that while the origins of the Transformers' home
-        planet Cybertron itself were a mystery, the species had evolved from
-        "the interaction of naturally occurring gears, levers and pulleys that
-        miraculously brought forth sentient beings". This theory (which would
-        much later be dubbed "atechnogenesis") would simply be dropped after the
-        4-issue mini-series, and has not been used in much at all since then.
-      </p>
+        <p>
+          <figure style="float: right">
+            <img
+              src="../images/the_worse_of_two_evils-buster_shocked.jpg"
+              alt="Panel 1 - Buster Witwicky has large wires connected to his head. Sound Effects: 'FFRZ ZAP' Narration: 'A powerful electrical charge surges through Buster Witwicky's brain. The pain is momentary but intense.'
+        Panel 2 - Buster limply falls to the floor head-first. Narration: 'A sun-like brightness turning to blackest black is the last image he sees...'"
+              width="100%"
+            />
+            <figcaption>Me when I stand up too fast.</figcaption>
+          </figure>
+          In issue 6 "The Worse of Two Evils!", Ratchet and the Autobots' human
+          friend Buster Witwicky Optimus tells Buster to connect a couple of
+          wires to his head so that they can "be in mindlink". The result is a
+          Buster being painfully shocked and losing consciousness for an unknown
+          period of time. Thanks Optimus.
+        </p>
+        <p>
+          He's fine though, and leaves without questioning what happened. In
+          issue 7 "Warrior School!", Ratchet and Buster are hanging out with
+          some college kids in the woods when Buster suddenly experiences that
+          same pain from the mindlink, which he now rationalizes as being from
+          exhaustion. Ratchet decides to leave him and go see the Ark for
+          himself. Upon verifying Buster's account, Ratchet ends up swearing by
+          something new, the "Primordial Program". Optimus tells Ratchet about
+          the Decepticons' plan to use the Creation Matrix, which he describes
+          as "the legendary Autobot program that creates new Transformer life".
+          This matches Megatron and Shockwave's description of the Creation
+          Matrix. Optimus also says he's "already taken steps to thwart those
+          plans", but neglects to mention any specifics other than telling
+          Ratchet that he must fight the Decepticon's.
+        </p>
+        <p>
+          Elsewhere, Buster has another exhaustion headache, apparently worse
+          this time. Also it makes some assorted tools around him float in the
+          air during it. Typical symptoms of exhaustion.
+        </p>
+        <p>
+          Back to the Ark, Ratchet makes a deal with Megatron, he will help
+          defeat Shockwave and restore command of the Decepticons to Megatron,
+          and in return, Megatron won't kill him right now. In making this deal,
+          Megatron introduces us to the "most sacred of Cybertronic rituals",
+          the "Rite of Oneness". This ritual consists of both parties pouring a
+          portion of their fuel into a shared container (here achieved by simply
+          removing their hands and pouring out of their wrist holes), and then
+          burning that fuel. If one were to break the bond their life is
+          forfeit, something Megatron claims no Autobot has ever done. This most
+          sacred of Cybertronic rites would go on to never appear or be
+          mentioned in anything else since. Despite that, the importance of
+          their fuel and the concept of "oneness" would both become extremely
+          important.
+        </p>
+        <p>
+          On to issue 8 "Repeat Performance!", Shockwave reveals some more
+          specifics of his plan. He will use the Creation Matrix program from
+          within Optimus Prime's head to create a new generation of Decepticons
+          from an appropriated jet assembly plant. This seems to suggest that
+          while the Creation Matrix creates Transformers life, it can only do so
+          from existing mechanical forms, rather than creating matter from
+          nothing.
+        </p>
+        <p>
+          Over in the
+          <a href="https://breezewiki.com/marvel/wiki/Savage_Land"
+            >Savage Land</a
+          >, Ratchet finds the body of the Dinobot (code-named) Slag in a tar
+          pit. Through the miracles of modern medicine, Ratchet is able to
+          access his memories. Apparently, the Dinobots were activated by the
+          Ark's computer 4 million years ago to deal with Shockwave. As per its
+          programming, it modified them to be able to transform into the native
+          intelligent lifeforms. However, due to the ship's damage, it converted
+          them into the form of dinosaurs (and a pteranodon), rather than any
+          kind of mechanical form. Of course, if it had tried to locate
+          intelligent mechanical life, it would not have succeeded at that
+          either. This tells us that reshaping a Transformers body to have a
+          different alternate mode is something that can be done with simple
+          machinery, further cementing the Creation Matrix's role as
+          specifically creating the mind of a Transformer. Furthering this point
+          even more, Shockwave, now at the jet assembly plant, says he will
+          manufacture bodies to "encase" the next generation of Decepticons,
+          given life by tapping into the Creation Matrix. Also, Ratchet gets out
+          of the Rite of Oneness when Megatron breaks it and tries to kill him.
+          He's got the Dinobots now though, so he's fine.
+        </p>
+      </div>
 
-      <p>
+      <div
+        class="section"
+        id="We're Gonna Need a Longer Comic (British-ly)"
+        level="3"
+      >
+        <h3>We're Gonna Need a Longer Comic (British-ly)</h3>
+        <p>
+          At the time, Marvel UK was a separate publishing venture from Marvel
+          US. While in the US, The Transformers followed a standard comic
+          release schedule, in the UK it was released in their standard magazine
+          format. This meant far more issues, usually with mixtures of main and
+          backup strip content, splitting US issues into parts, and creating
+          entirely new stories to fill the gaps in the schedule. By the end of
+          the run the US comic would have 80 issues, while the UK comic had
+          <em>332</em> issues.
+        </p>
+        <p>
+          The first three UK-original stories were released between the the end
+          of the mini-series with US issue 4 (UK 7-8), and the beginning of the
+          ongoing run (and the introduction of the Creation Matrix) with US
+          issue 5 (UK 22-23). UK 9-12 comprise the story "Man of Iron" which
+          while not particularly relevant for this discussion, is very good.
+          It's also the only UK story to be reprinted in the US comic (as issues
+          34 and 35). The second of the three is "The Enemy Within!" (UK 13-17),
+          whose contents are also not very relevant here. What is relevant is
+          its writer, a man by the name of
+          <b>Simon Furman</b>. The third of the three however, does hold some
+          relevant details.
+        </p>
         <figure style="float: right">
           <img
-            src="../images/the_worse_of_two_evils-buster_shocked.jpg"
-            alt="Panel 1 - Buster Witwicky has large wires connected to his head. Sound Effects: 'FFRZ ZAP' Narration: 'A powerful electrical charge surges through Buster Witwicky's brain. The pain is momentary but intense.'
-        Panel 2 - Buster limply falls to the floor head-first. Narration: 'A sun-like brightness turning to blackest black is the last image he sees...'"
+            src="../images/decepticon_dam_busters-bumblebee.jpg"
+            height="20%"
+            alt="Two images of Bumblebee's face from 'Decepticon Dam-Busters. In the first, he is being swept away in the water from a collapsed dam, is eyes and mouth agape in fear. In the second, he is once more wide-eyed and mouthed with fear, this time pointing towards the incoming deluge of water."
+          />
+          <figcaption>Look at this creature.</figcaption>
+        </figure>
+        <p>
+          "Raiders of the Lost Ark" (UK 18-21) concerns, as the name suggests, a
+          raid on the Ark. In response to the Decepticons' raid on the Ark
+          Optimus Prime reactivates the ships computer, named Auntie. Auntie,
+          having been damaged in the crash, decides to hold a trial to determine
+          which side should be eradicated. Two things of note about Auntie. One,
+          she is described as the "living brain" of the Ark, and displays at
+          least some degree of intelligence and sapience. Two, <em>she</em> is
+          described as the "living brain" of the Ark. The ability for the
+          Autobots to create an artificial mind, and one ascribed feminine
+          characteristics at that, is perhaps somewhat counter to what would
+          later be established with the Creation Matrix. This issue also
+          features a seemingly non-sentient drone in the form of Guardian,
+          further showcasing their ability to create not-quite-Transformers.
+          Strangely, Auntie seems to take on a physical energy/hologram form of
+          some kind, that when attacked by Ravage actually "kills" her. A bit
+          strange for a computer program. After this issue, the UK comic would
+          print issues 5-8 of the US comic (as discussed in the previous
+          section) as its own issues 22-28.
+        </p>
+
+        <figure style="float: left">
+          <img
+            src="../images/the_wrath_of_guardian-brain_blast.jpg"
+            height="30%"
             width="100%"
           />
-          <figcaption>Me when I stand up too fast.</figcaption>
+          <figcaption>Fabulous Secret Powers</figcaption>
         </figure>
-        In issue 6 "The Worse of Two Evils!", Ratchet and the Autobots' human
-        friend Buster Witwicky Optimus tells Buster to connect a couple of wires
-        to his head so that they can "be in mindlink". The result is a Buster
-        being painfully shocked and losing consciousness for an unknown period
-        of time. Thanks Optimus.
-      </p>
-      <p>
-        He's fine though, and leaves without questioning what happened. In issue
-        7 "Warrior School!", Ratchet and Buster are hanging out with some
-        college kids in the woods when Buster suddenly experiences that same
-        pain from the mindlink, which he now rationalizes as being from
-        exhaustion. Ratchet decides to leave him and go see the Ark for himself.
-        Upon verifying Buster's account, Ratchet ends up swearing by something
-        new, the "Primordial Program". Optimus tells Ratchet about the
-        Decepticons' plan to use the Creation Matrix, which he describes as "the
-        legendary Autobot program that creates new Transformer life". This
-        matches Megatron and Shockwave's description of the Creation Matrix.
-        Optimus also says he's "already taken steps to thwart those plans", but
-        neglects to mention any specifics other than telling Ratchet that he
-        must fight the Decepticon's.
-      </p>
-      <p>
-        Elsewhere, Buster has another exhaustion headache, apparently worse this
-        time. Also it makes some assorted tools around him float in the air
-        during it. Typical symptoms of exhaustion.
-      </p>
-      <p>
-        Back to the Ark, Ratchet makes a deal with Megatron, he will help defeat
-        Shockwave and restore command of the Decepticons to Megatron, and in
-        return, Megatron won't kill him right now. In making this deal, Megatron
-        introduces us to the "most sacred of Cybertronic rituals", the "Rite of
-        Oneness". This ritual consists of both parties pouring a portion of
-        their fuel into a shared container (here achieved by simply removing
-        their hands and pouring out of their wrist holes), and then burning that
-        fuel. If one were to break the bond their life is forfeit, something
-        Megatron claims no Autobot has ever done. This most sacred of
-        Cybertronic rites would go on to never appear or be mentioned in
-        anything else since. Despite that, the importance of their fuel and the
-        concept of "oneness" would both become extremely important.
-      </p>
-      <p>
-        On to issue 8 "Repeat Performance!", Shockwave reveals some more
-        specifics of his plan. He will use the Creation Matrix program from
-        within Optimus Prime's head to create a new generation of Decepticons
-        from an appropriated jet assembly plant. This seems to suggest that
-        while the Creation Matrix creates Transformers life, it can only do so
-        from existing mechanical forms, rather than creating matter from
-        nothing.
-      </p>
-      <p>
-        Over in the
-        <a href="https://breezewiki.com/marvel/wiki/Savage_Land">Savage Land</a
-        >, Ratchet finds the body of the Dinobot (code-named) Slag in a tar pit.
-        Through the miracles of modern medicine, Ratchet is able to access his
-        memories. Apparently, the Dinobots were activated by the Ark's computer
-        4 million years ago to deal with Shockwave. As per its programming, it
-        modified them to be able to transform into the native intelligent
-        lifeforms. However, due to the ship's damage, it converted them into the
-        form of dinosaurs (and a pteranodon), rather than any kind of mechanical
-        form. Of course, if it had tried to locate intelligent mechanical life,
-        it would not have succeeded at that either. This tells us that reshaping
-        a Transformers body to have a different alternate mode is something that
-        can be done with simple machinery, further cementing the Creation
-        Matrix's role as specifically creating the mind of a Transformer.
-        Furthering this point even more, Shockwave, now at the jet assembly
-        plant, says he will manufacture bodies to "encase" the next generation
-        of Decepticons, given life by tapping into the Creation Matrix. Also,
-        Ratchet gets out of the Rite of Oneness when Megatron breaks it and
-        tries to kill him. He's got the Dinobots now though, so he's fine.
-      </p>
+        <p>
+          UK issues 29 and 30 comprise the story "Decepticon Dam-Busters!" once
+          more written by Simon Furman in which we see an instance of Optimus
+          Prime swearing "by the Matrix!". There is really nothing else of note
+          for this story, it's a flashback that is almost bar-for-bar the
+          Sherman Dam sequence from the cartoon mini-series. It does, however,
+          have some incredibly funny Bumblebee expressions from artist John
+          Stokes. The subsequent issue 31 story "The Wrath of Guardian!"
+          features the return of the Autobot battle drone Guardian, now under
+          Decepticon control. Much more importantly, we learn that the power of
+          the Creation Matrix has already been used to give life to the six new
+          Decepticons. Specifically, it was used to "form" their brain modules.
+          Prime also reveals, through thought-bubble, that the mindlink with
+          Buster was him transferring the Creation Matrix into his mind, so the
+          Decepticons could no longer have it. We then see Buster having another
+          Brain Blast, which this time fixes a nearby tape deck. Neato.
+        </p>
+        <p>
+          Issue 32 "The Wrath of Grimlock" is effectively part 2 of "The Wrath
+          of Guardian". The issue opens with Wheeljack controlling the headless
+          body of Optimus Prime remotely. As he says, "without a brain module, a
+          Transformer is just mere circuitry, manoeuvrable by a computer
+          signal." Yet more reinforcement that it is the brain module, formed by
+          the Creation Matrix, that defines the "life" of a Transformer. The
+          rest of the story sees Swoop defeat Guardian, seemingly dying in the
+          process. Rather notoriously Swoop's toy was not released in the UK
+          which is probably why Furman chose to ruthlessly murder the poor guy.
+        </p>
+      </div>
     </div>
-
-    <h2>We're Gonna Need a Longer Comic (British-ly)</h2>
-    <div>
-      <p>
-        At the time, Marvel UK was a separate publishing venture from Marvel US.
-        While in the US, The Transformers followed a standard comic release
-        schedule, in the UK it was released in their standard magazine format.
-        This meant far more issues, usually with mixtures of main and backup
-        strip content, splitting US issues into parts, and creating entirely new
-        stories to fill the gaps in the schedule. By the end of the run the US
-        comic would have 80 issues, while the UK comic had <em>332</em> issues.
-      </p>
-      <p>
-        The first three UK-original stories were released between the the end of
-        the mini-series with US issue 4 (UK 7-8), and the beginning of the
-        ongoing run (and the introduction of the Creation Matrix) with US issue
-        5 (UK 22-23). UK 9-12 comprise the story "Man of Iron" which while not
-        particularly relevant for this discussion, is very good. It's also the
-        only UK story to be reprinted in the US comic (as issues 34 and 35). The
-        second of the three is "The Enemy Within!" (UK 13-17), whose contents
-        are also not very relevant here. What is relevant is its writer, a man
-        by the name of
-        <b>Simon Furman</b>. The third of the three however, does hold some
-        relevant details.
-      </p>
-      <figure style="float: right">
-        <img
-          src="../images/decepticon_dam_busters-bumblebee.jpg"
-          height="20%"
-          alt="Two images of Bumblebee's face from 'Decepticon Dam-Busters. In the first, he is being swept away in the water from a collapsed dam, is eyes and mouth agape in fear. In the second, he is once more wide-eyed and mouthed with fear, this time pointing towards the incoming deluge of water."
-        />
-        <figcaption>Look at this creature.</figcaption>
-      </figure>
-      <p>
-        "Raiders of the Lost Ark" (UK 18-21) concerns, as the name suggests, a
-        raid on the Ark. In response to the Decepticons' raid on the Ark Optimus
-        Prime reactivates the ships computer, named Auntie. Auntie, having been
-        damaged in the crash, decides to hold a trial to determine which side
-        should be eradicated. Two things of note about Auntie. One, she is
-        described as the "living brain" of the Ark, and displays at least some
-        degree of intelligence and sapience. Two, <em>she</em> is described as
-        the "living brain" of the Ark. The ability for the Autobots to create an
-        artificial mind, and one ascribed feminine characteristics at that, is
-        perhaps somewhat counter to what would later be established with the
-        Creation Matrix. This issue also features a seemingly non-sentient drone
-        in the form of Guardian, further showcasing their ability to create
-        not-quite-Transformers. Strangely, Auntie seems to take on a physical
-        energy/hologram form of some kind, that when attacked by Ravage actually
-        "kills" her. A bit strange for a computer program. After this issue, the
-        UK comic would print issues 5-8 of the US comic (as discussed in the
-        previous section) as its own issues 22-28.
-      </p>
-
-      <figure style="float: left">
-        <img
-          src="../images/the_wrath_of_guardian-brain_blast.jpg"
-          height="30%"
-          width="100%"
-        />
-        <figcaption>Fabulous Secret Powers</figcaption>
-      </figure>
-      <p>
-        UK issues 29 and 30 comprise the story "Decepticon Dam-Busters!" once
-        more written by Simon Furman in which we see an instance of Optimus
-        Prime swearing "by the Matrix!". There is really nothing else of note
-        for this story, it's a flashback that is almost bar-for-bar the Sherman
-        Dam sequence from the cartoon mini-series. It does, however, have some
-        incredibly funny Bumblebee expressions from artist John Stokes. The
-        subsequent issue 31 story "The Wrath of Guardian!" features the return
-        of the Autobot battle drone Guardian, now under Decepticon control. Much
-        more importantly, we learn that the power of the Creation Matrix has
-        already been used to give life to the six new Decepticons. Specifically,
-        it was used to "form" their brain modules. Prime also reveals, through
-        thought-bubble, that the mindlink with Buster was him transferring the
-        Creation Matrix into his mind, so the Decepticons could no longer have
-        it. We then see Buster having another Brain Blast, which this time fixes
-        a nearby tape deck. Neato.
-      </p>
-      <p>
-        Issue 32 "The Wrath of Grimlock" is effectively part 2 of "The Wrath of
-        Guardian". The issue opens with Wheeljack controlling the headless body
-        of Optimus Prime remotely. As he says, "without a brain module, a
-        Transformer is just mere circuitry, manoeuvrable by a computer signal."
-        Yet more reinforcement that it is the brain module, formed by the
-        Creation Matrix, that defines the "life" of a Transformer. The rest of
-        the story sees Swoop defeat Guardian, seemingly dying in the process.
-        Rather notoriously Swoop's toy was not released in the UK which is
-        probably why Furman chose to ruthlessly murder the poor guy.
-      </p>
-    </div>
-
-    <h2>Etymology, Cyberpunk, and Linear Algebra</h2>
-    <div>
-      <p>
-        Before we return to the main Marvel US story, I'm going to take some
-        time to introduce some of the wider (that is, non-Transformers) context.
-        Starting with some etymology.
-      </p>
-      <cite>
-        <a href="https://en.wiktionary.org/wiki/matrix#English"
-          >matrix - Wiktionary, the free dictionary</a
-        >,
-        <a href="https://en.wiktionary.org/wiki/Matrix#English"
-          >Matrix - Wiktionary, the free dictionary</a
-        >
-      </cite>
-      <p>
-        Wiktionary gives 20 different definitions for the "matrix", and 2 for
-        "Matrix". None of these really fit our needs. When you hear the word
-        "matrix", your first thought is likely the definition 1 for "the
-        Matrix":
-      </p>
-      <blockquote>
-        1. (science fiction) A simulated reality to which many humans are
-        connected. In some works created by sentient machines to subdue humans.
-      </blockquote>
-      <p>
-        This, of course, is because of the 1999 movie
-        <i><a href="https://en.wikipedia.org/wiki/The_Matrix">The Matrix</a></i
-        >. But that is obviously not why Budiansky chose the word (1999 is after
-        1985). However, <i>The Matrix</i> takes the name (along with
-        <i>many</i> other concepts) from the 1984(<b>!</b>) foundational
-        <a href="https://en.wikipedia.org/wiki/Cyberpunk">cyberpunk</a> novel
-        <a href="https://en.wikipedia.org/wiki/Neuromancer"
-          ><i>Neuromancer</i></a
-        >
-        by William Gibson. Released a less than two years after the adoption of
-        <a href="https://en.wikipedia.org/wiki/ARPANET">ARPANET</a> fully
-        adopted
-        <a href="https://en.wikipedia.org/wiki/Internet_protocol_suite"
-          >TCP/IP</a
-        >, Gibon's vision of Cyberspace and the Matrix as presented in
-        <i>Neuromancer</i> show a surprisingly accurate look into what the
-        <a href="https://en.wikipedia.org/wiki/World_Wide_Web"
-          >World Wide Web</a
-        >
-        would become. In a 1994 interview with Dan Josefsson, Gibson describes
-        Cyberspace as
-      </p>
-      <figure class="quote">
+    <div class="section" id="Intermission" level="2">
+      <h2>Intermission</h2>
+      <div
+        class="section"
+        id="Etymology, Cyberpunk, and Linear Algebra"
+        level="3"
+      >
+        <h3>Etymology, Cyberpunk, and Linear Algebra</h3>
+        <p>
+          Before we return to the main Marvel US story, I'm going to take some
+          time to introduce some of the wider (that is, non-Transformers)
+          context. Starting with some etymology.
+        </p>
+        <cite>
+          <a href="https://en.wiktionary.org/wiki/matrix#English"
+            >matrix - Wiktionary, the free dictionary</a
+          >,
+          <a href="https://en.wiktionary.org/wiki/Matrix#English"
+            >Matrix - Wiktionary, the free dictionary</a
+          >
+        </cite>
+        <p>
+          Wiktionary gives 20 different definitions for the "matrix", and 2 for
+          "Matrix". None of these really fit our needs. When you hear the word
+          "matrix", your first thought is likely the definition 1 for "the
+          Matrix":
+        </p>
         <blockquote>
-          "Cyberspace is a metaphor that allows us to grasp this place where
-          since about the time of the second world war we've increasingly done
-          so many of the things that we think of as civilization. Cyberspace is
-          where we do our banking, it's actually where the bank keeps your money
-          these days because it's all direct electronic transfer. It's where the
-          stock market actually takes place, it doesn't occur so much any more
-          on the floor of the exchange but in the electronic communication
-          between the worlds stock-exchanges. So I think that since so much of
-          what we do is happening digitally and electronically, it's useful to
-          have an expression that allows that all to be part of the territory. I
-          think it makes it easier for us to visualize what we're doing with
-          this stuff." - William Gibson
+          1. (science fiction) A simulated reality to which many humans are
+          connected. In some works created by sentient machines to subdue
+          humans.
         </blockquote>
-        <figcaption>
-          <cite>
-            <a href="https://www.josefsson.net/gibson/"
-              >An interview with William Gibson (by Dan Josefsson)</a
-            >
-          </cite>
-        </figcaption>
-      </figure>
+        <p>
+          This, of course, is because of the 1999 movie
+          <i
+            ><a href="https://en.wikipedia.org/wiki/The_Matrix"
+              >The Matrix</a
+            ></i
+          >. But that is obviously not why Budiansky chose the word (1999 is
+          after 1985). However, <i>The Matrix</i> takes the name (along with
+          <i>many</i> other concepts) from the 1984(!) foundational
+          <a href="https://en.wikipedia.org/wiki/Cyberpunk">cyberpunk</a> novel
+          <a href="https://en.wikipedia.org/wiki/Neuromancer"
+            ><i>Neuromancer</i></a
+          >
+          by William Gibson. Released a less than two years after the adoption
+          of
+          <a href="https://en.wikipedia.org/wiki/ARPANET">ARPANET</a> fully
+          adopted
+          <a href="https://en.wikipedia.org/wiki/Internet_protocol_suite"
+            >TCP/IP</a
+          >, Gibon's vision of Cyberspace and the Matrix as presented in
+          <i>Neuromancer</i> show a surprisingly accurate look into what the
+          <a href="https://en.wikipedia.org/wiki/World_Wide_Web"
+            >World Wide Web</a
+          >
+          would become. In a 1994 interview with Dan Josefsson, Gibson describes
+          Cyberspace as
+        </p>
+        <figure class="quote">
+          <blockquote>
+            "Cyberspace is a metaphor that allows us to grasp this place where
+            since about the time of the second world war we've increasingly done
+            so many of the things that we think of as civilization. Cyberspace
+            is where we do our banking, it's actually where the bank keeps your
+            money these days because it's all direct electronic transfer. It's
+            where the stock market actually takes place, it doesn't occur so
+            much any more on the floor of the exchange but in the electronic
+            communication between the worlds stock-exchanges. So I think that
+            since so much of what we do is happening digitally and
+            electronically, it's useful to have an expression that allows that
+            all to be part of the territory. I think it makes it easier for us
+            to visualize what we're doing with this stuff." - William Gibson
+          </blockquote>
+          <figcaption>
+            <cite>
+              <a href="https://www.josefsson.net/gibson/"
+                >An interview with William Gibson (by Dan Josefsson)</a
+              >
+            </cite>
+          </figcaption>
+        </figure>
+        <p>
+          The vast digital entity aspects of <i>Neuromancer</i>'s Matrix do seem
+          present in Budiansky's. The timing means it is certainly possible this
+          influenced him, there is no evidence he was even aware of the book at
+          the time.
+        </p>
+        <p>
+          So instead, let's take a look at some of the other definitions of
+          "matrix". Here's a few promising definitions.
+        </p>
+        <blockquote>
+          <ul>
+            <li>1. The cavity or mold in which anything is formed.</li>
+            <li>2. (archaic) the uterus.</li>
+            <li>
+              3. The metaphorical place where something is made, formed, or
+              given birth.
+            </li>
+            <li>
+              4. (biology) The material or tissue in which more specialized
+              structures are embedded.
+            </li>
+            <li>8. A table of data.</li>
+            <li>
+              9. (mathematics, graph theory) A rectangular arrangement of
+              numbers or terms having various uses such as transforming
+              coordinates in geometry, solving systems of linear equations in
+              linear algebra and representing graphs in graph theory.
+            </li>
+            <li>
+              12. (electronics) A grid-like arrangement of electronic
+              components, especially one intended for information coding,
+              decoding or storage.
+            </li>
+            <li>
+              18. (dyeing) The five simple colours (black, white, blue, red, and
+              yellow) from which all the others are formed.
+            </li>
+          </ul>
+        </blockquote>
+        <p>
+          Well that's a lot. But there are clearly common threads between them.
+          The etymology of the word can help explain where all these definitions
+          come from. The English word "matrix" comes from either the Old French
+          word "matrice" ("pregnant animal") or the Latin word "mātrīx" (dam (a
+          non-human animal kept for breeding), womb). Both are ultimately from
+          the Latin word
+          <a href="https://en.wiktionary.org/wiki/mater#Latin">"mater"</a>
+          (mother) and the ending
+          <a href="https://en.wiktionary.org/wiki/-trix#Latin">"-īx"</a>, which
+          creates a feminine
+          <a href="https://en.wikipedia.org/wiki/Agent_noun">agent noun</a>. So,
+          in a somewhat literal sense, "matrix" means "an entity that acts as a
+          mother does". So perhaps the most useful of the above definitions is
+          3, "The metaphorical place where something is made, formed, or given
+          birth." Many of the other definitions are simply enough to find the
+          connection, but another useful idea is that of the mathematical
+          matrix.
+        </p>
+        <p>
+          Definition 9 explains the mathematical concept of a matrix in a rather
+          broad form. The most familiar form of a mathematical matrix is as a
+          simply grid of numbers. The idea of using a rectangular array of
+          numbers to solve linear equations predates the name "matrix" by over
+          1900 years. The earliest known use of the method (as well as what is
+          now typically called
+          <a href="https://en.wikipedia.org/wiki/Gaussian_elimination"
+            >Gaussian elimination</a
+          >) is found in
+          <a
+            href="https://en.wikipedia.org/wiki/The_Nine_Chapters_on_the_Mathematical_Art"
+            ><i>The Nine Chapters on the Mathematical Art</i></a
+          >, a Chinese book from no later than 93CE. The modern name 'matrix'
+          was coined in 1850 by the English mathematician
+          <a href="https://en.wikipedia.org/wiki/James_Joseph_Sylvester"
+            >James Joseph Sylvester</a
+          >. Sylvester described a matrix as being a common parent from which
+          multiple
+          <a href="https://en.wikipedia.org/wiki/Minor_(linear_algebra)"
+            >minors</a
+          >
+          arise. This definition is where the idea of a matrix as a grid of data
+          or components comes from. (I will spare you a more in-depth look at
+          linear algebra for now)
+        </p>
+        <p>
+          So what is the Creation Matrix then? Well, first of all, its
+          redundant. The nature of a matrix is creation. However, considering
+          the target audience was likely not very well-read (literal children),
+          the added descriptor was probably a wise choice. Back to Budiansky's
+          quote from earlier, he wrote in the Matrix as a way to explain how new
+          Transformers are created when their species lacks any female members.
+          The answer he came up with then, is a matrix, that is, a womb.
+          <b
+            >The Creation Matrix is the literal and metaphorical mother of all
+            Transformers.</b
+          >
+        </p>
+      </div>
+    </div>
+
+    <div class="section" id="Material Overview - Continued" level="2">
+      <h2>Material Overview - Continued</h2>
+      <div class="section" id="Behold, the Constructicons!" level="3">
+        <h3>Behold, the Constructicons!</h3>
+        <figure style="float: right">
+          <img
+            src="../images/next_best_thing-opening.jpg"
+            height="50%"
+            width="100%"
+          />
+          <figcaption>
+            Optimus heads apparently shrivel up when away from their body.
+          </figcaption>
+        </figure>
+        <p>
+          We now return to <em>The Transformers</em>, where our UK adventures
+          have merged with where we left of in the US comic. US issue 9 (UK
+          33-34) "DIS-Integrated Circuits!" features the introduction of the
+          robot-hating human super-villain Circuit Breaker as well as the
+          partnership between the Autobots and the unrealistic sane and
+          reasonable president of Blackrock Enterprises G. B. Blackrock. None of
+          which really matters here. We only care about the two pages in the
+          issue that are about the Matrix. Here, the Americans get confirmation
+          for the first time that Optimus Prime had transferred the Creation
+          Matrix into a human. (Although it still doesn't say who) We also see
+          the Decepticon brain modules, although they look pretty different from
+          how they did in "The Wrath of Guardian". Meanwhile, Buster has another
+          Brain Blast, levitating some stuff, and coming to a sudden, profound
+          understanding of how to fix a car engine. Rather helpful.
+        </p>
+
+        <p>
+          Issue 10 (UK 35-36) is titled "The Next Best Thing to Being There!"
+          and opens with an interesting conversation between Optimus and
+          Shockwave. Shockwave argues that Optimus as, and this is the word he
+          uses, the "parent" of the new Decepticons should feel pride. Optimus
+          instead loathes Shockwave, but even more himself for being somewhat
+          responsible for the Transformers' presence on Earth. Shockwave's very
+          direct use of the word "parent" seems to consider Optimus as a kind of
+          mother to the new Transformers, as the womb that is the Creation
+          Matrix was inside his head after all. His loathing of Shockwave for
+          "forcing [him] to be a part of this obscene act" positions Shockwave's
+          actions as akin to rape, a topic perhaps unexpected in a children's
+          toyline tie-in comic. We see the brain modules (now more closely
+          resembling the ones in "The Wrath of Guardian") being placed into some
+          kind of casing, encoded with their "functions" and "ultimate purpose",
+          undergoing some kind of energizing process (or becoming "fully
+          enlarged" as Shockwave confusingly puts it), and then placed into the
+          constructed bodies. The result is, as you may have guessed from the
+          number six, the Constructicons. Notably, these newborn Transformers
+          are already fully aware of their purpose as Decepticons, and of
+          Shockwave's role as their commander. No crying infants here,
+          Transformers come fully(ish) matured. Optimus thinks that while he is
+          helpless to interfere, he must "bear the burden of responsibility for
+          the evil they inflict". This somewhat absurd sense of guilt would
+          become the staple flaw of Optimus Prime across many versions of the
+          character. With the rape analogy, this guilt seems perhaps a bit more
+          nuanced. A bit later, we Shockwave reveals to Optimus that he's
+          constructed a body for a seventh new Decepticon, one he calls Jetfire.
+          He needs only to imbue it with life using the Creation Matrix in
+          Optimus' head. Meanwhile Buster, who actually has the Matrix in his
+          head, has learned to control his ability to move metal objects, and
+          apparently now understand them as if they were a part of himself. Wild
+          thing, that Matrix. Skipping through the adventures of Huffer and
+          Bomber Bill against the Constructicon combiner Devastator, the issue
+          ends with Shockwave starting to catch on that Optimus no longer has
+          the Matrix, and so has no reason to be kept alive. Uh oh!
+        </p>
+        <figure style="float: right">
+          <img
+            src="../images/brainstorm-jetfire_disassembled.jpg"
+            height="60%"
+          />
+          <figcaption>They're doing this to me tomorrow.</figcaption>
+        </figure>
+        <p>
+          Issue 11 (UK 37-38) is titled "Brainstorm!" and opens with Buster
+          laying in bed reading an "Advanced Physics" book thinking about his
+          strange new powers while levitating a bunch of metal stuff. Shockwave
+          learns the Creation Matrix is inside Buster. The Autobots have
+          Shockwave's place tapped, so they now also know. (Although Ratchet
+          probably could've figured it out on his own) The Autobots send
+          Bumblebee and Bluestreak to find him, and Laserbeak follows. Then,
+          Shockwave programs the lifeless body of Jetfire to capture Buster.
+          Jetfire proves to be a bit too much for the two Autobots, but
+          Bumblebee notices that he (or rather, it) does not react with pain
+          when shot. Bumblebee concludes that it must then be unliving metal,
+          which means the Creation Matrix can control it. (So apparently that
+          power was known by the Autobots already) With some convincing, Buster
+          eventually manages to use the Matrix to completely disassemble
+          Jetfire. Bumblebee removes Jetfire's brain, and Buster reassembles it
+          into jet mode. Elsewhere, the Autobots march (well, drive) toward the
+          Decepticon base, as Shockwave now knowing Optimus does not have the
+          Matrix, prepares to execute the Autobot leader.
+        </p>
+        <p>
+          Issue 12 (UK 39-40) "Prime Time!" is the final issue of this Matrix
+          storyline. Shockwave has discovered the tapped phone, but chooses to
+          allow his plan to drop Optimus' head into a swamp to be overheard by
+          the Autobots. Jetfire, now reprogrammed by Buster, brings Buster to
+          Shockwave in a plan to to try and help save Optimus. However, Jetfire
+          gets into some trouble with the Air Force, and its evasive manuevers
+          end up knocking Buster unconscious. Without Buster to control it,
+          Jetfire obeys Shockwave hands over Buster's unconscious body, then
+          takes Prime's head and drops it into the swamp. The Autobots are there
+          waiting and bring the head to his body. Once close enough, the head
+          takes radio-control of the body and reattaches itself. Optimus
+          promptly starts shooting the Autobots. Some Decepticons arrive and
+          inform the Autobots that Optimus obeys them now. Darn. Buster wakes up
+          finding himself strapped to a table with some drills slowly
+          approaching his head. He (and we) also learn that the actual head of
+          Optimus Prime is still in the assembly plant and the one attached to
+          his body is, of course, a fake. Jetfire returns and Buster uses the
+          Matrix to override Shockwave's programming, commanding Jetfire to
+          "smash Shockwave" and then take the real Optimus head to his body. The
+          real Optimus head connects to the body with radio-control, rips off
+          the fake one, and finally restores his full form. And then he beats
+          the shit out of the Decepticons. Hell yeah! Shockwave tries to fight
+          him, but ends up sinking in the swamp. Optimus rescues Buster and uses
+          an "electromagnetic path" to transfer the Creation Matrix back into
+          his mind. The comic ends by promising the next issue will feature the
+          return of Megatron, and also be the "Weirdest Transformers Story
+          Yet!". At the time that was not
+          <em>that</em> high of a bar. Today, that would be one hell of a claim.
+        </p>
+        <p>
+          The next issue of the UK comic would not be that promised "Weirdest
+          Story". Issue 13 of the US run wouldn't come until issue 51. So now we
+          have a 10 issue run of UK stories from issues 41-50. First up, issue
+          40 is "Christmas Breaker!", a Christmas issue published December 21st
+          of 1985. There's nothing Matrix related here, but given that I am
+          writing this on December 23rd of 2026, it would be strange not to
+          mention it. Issues 42-44 "Crisis of Command!" written by Mike Collins
+          (parts 1 and 3) and James Hill (part 2) opens with Prowl and Jazz
+          arguing over whether the Matrix should be used to wipe out the
+          Decepticons. Prowl says yes, Jazz says no. Prowl wants to create an
+          army of "Ultimate Autobots" designed as fighters. Optimus sides with
+          Jazz, claiming that the Creation Matrix is sacred and he will not have
+          it perverted. Optimus says that bringing all-out war to Earth would be
+          too high a price, and that they should be protecting the Earth and its
+          people. Optimus questions if he is truly fit to lead, given the recent
+          failures and current discontent. Ravage is watching Optimus all the
+          while, and intentionally trips the Ark's alarms. Ravage is captured
+          but apparently due to his "electromagnetic emission shielding" he can
+          just leave the security cell. All according to Soundwave's plan.
+          Bumblebee decides that since Optimus is under so much stress, he
+          should just try and pursue Ravage on his own. Without telling anyone.
+          He's not the brightest. Ravage allows himself to be chased into a trap
+          the Decepticons had set. The Decepticons take Bee prisoner, and demand
+          Optimus show up to get him alone. So Optimus agrees to go into the
+          obvious trap, because poor little Bumblebee is in trouble. He is
+          attacked, of course, and while he is down he remembers what he said
+          earlier to Prowl "I am not a warrior by choice!" and what Emirate
+          Xaaron said to him so long ago when bestowing his rank upon him...
+          Wait. Who is Emirate Xaaron.
+        </p>
+      </div>
+
+      <div class="section" id="Of Leadership" level="3">
+        <h3>Of Leadership</h3>
+        <figure style="float: right">
+          <img src="../images/crisis_of_command-sad_prime.png" />
+          <figcaption>:( man...</figcaption>
+        </figure>
+        <p>
+          The "Til All Are One Compendium" for some reason places the prose
+          story "State Games" from the UK 1986 Annual and the comic story "And
+          There Shall Come...a Leader!" in that order, immediately after US
+          issue 4 for some ungodly reason. The 1985 annual released in late
+          1985, probably a little bit before the first part of "Crisis in
+          Command!", so now it's time to go back and look at it. "And There
+          Shall Come...a Leader!" written by Simon Furman is a prequel story
+          taking place on Cybertron in the early days of the war, just before
+          Optimus Prime was made leader of the Autobots. Optimus laments how the
+          pesky Autobot politics of the Council of Autobot Elders forces him to
+          stand by and let his comrades die. Emirate Xaaron manages to convince
+          the High Council to give full control of the Autobot forces to one
+          warrior, specifically, Optimus Prime. As Xaaron tells him, "The fate
+          of the Autobots is in your hands now". Megatron makes his advance on
+          Iacon Central but is met by the Autobots, now led by Optimus, on a
+          bridge. The Autobots do not do very well. But down below, Gears and
+          some others are ready to collapse the bridge. Apparently they had been
+          weakening it without Council approval for a while. Optimus is shot by
+          Megatron and tells the Autobots to retreat without him. The bridge is
+          blown up, but Windcharger saves Optimus using his magnetic powers.
+          Megatron surely could not have survived that, so all is good. Well
+          except that Megatron did survive. And so as Optimus is nearly defeated
+          in his attempt to save Bumblebee, he remembers what Xaaron said to
+          him, "The fate of the Autobots is in your hands now". So he goes beast
+          mode (not like that) and takes out the trio of Decepticon jets with
+          ease. As the narration says
+          <figure class="quote">
+            <blockquote>
+              "Starscream could never be a leader! He has not the spark of
+              command, the mark of destiny! Optimus has all this - and
+              <span style="font-weight: bold">more!</span> He was trusted with
+              the Creation Matrix because he held life more important than
+              power. "I am not a warrior by choice," he'd said. But he is a
+              leader. He is what necessity asks of him!"
+            </blockquote>
+          </figure>
+          Some might even say, he has "The Touch". (subtle foreshadowing)
+          Bumblebee seems to agree, saying to Soundwave
+          <figure class="quote">
+            <blockquote>
+              "You have no compassion, no honour - not even amongst yourselves!
+              You could never <em>lead</em> like Optimus!"
+            </blockquote>
+          </figure>
+          Optimus succeeds in saving Bumblebee, and with newfound confidence
+          declares he will not pervert the Matrix, because
+          <figure class="quote">
+            <blockquote>
+              "A leader is more than a being who eliminates opposition, more
+              than an engine of annihilation! It is compassion for the beings
+              who roam this planet that puts us above the Decepticons!"
+            </blockquote>
+          </figure>
+        </p>
+        <p>
+          Issues 45 and 46 are "The Icarus Theory" written Simon Furman. The
+          story follows an employee of
+          <a
+            href="https://breezewiki.com/marvel/wiki/Roxxon_Energy_Corporation_(Earth-616)"
+            >Roxxon Oil</a
+          >
+          named Professor Peter Anthony Morris. Morris is a bit disgruntled, to
+          say the least. He believes the Transformers are machines created by
+          Blackrock controlled using something similar to his own creation, the
+          "neural relay link". While fishing in a fish-less artificial lake, he
+          catches on something. It turns out to be the body of Swoop, which he
+          controls with his neural relay link, gets a little carried away and
+          accidentally kills a guard, and then goes to attack the Autobots.
+          Optimus is able to exploit Swoops hatred of authority to reawaken him,
+          and he regains control. Morris, now realizing the Transformers are
+          thinking and feeling beings (and internalizing the fact he killed a
+          man) begs for forgiveness. Optimus forgives him due to his
+          insightfulness, but still questions how a human was able to control a
+          being given life by the Creation Matrix. This question would go
+          unanswered. Then Swoop goes crazy and flies off. Morris uses the
+          neural relay link to bring him back, Ratchet finds that in the four
+          million years in the swamp, Swoop's cybo-<a
+            href="https://en.wikipedia.org/wiki/Dendrite"
+            >dendrons</a
+          >
+          to corrode, sending him into a "primal fury". Optimus realizes this
+          means the same will occur with the other four Dinobots.
+        </p>
+        <p>
+          Issues 47-50 are "Dinobot Hunt!", once again written by Simon Furman.
+          First to be hunted is Snarl, who is initially buried peacefully in the
+          sand, before some soldiers bother him and he goes on a rampage in
+          instinctual self-defense. Snarl is captured thanks to the use of an
+          experimental disintegration bomb made by the US military, which
+          succeeds in incapacitating him, but his survival seems to suggest
+          whatever he is made of is not a molecular structure the scientists
+          creating the bomb had anticipated. Which implies the Cybertronian
+          metal is rather hugely different from any Earth metal. Maybe has
+          something to do with it being "living" metal. Sludge is hanging out in
+          a swamp, apparently his instincts lead him to "eating" (vaporize)
+          local plant life, while a news crew films him. Eventually, the
+          Decepticons end up taking him down. Elsewhere, a couple of cowboys on
+          horseback are trying to wrangle up Slag. We learn that at some point
+          off-panel, Jetfire had been given life by Optimus Prime using the
+          Creation Matrix, and is now working with the Autobots. He still has a
+          Decepticon insignia though, which Ironhide does not appreciate. They
+          succeed in capturing Slag, with difficultly. The C-team in Canada,
+          tasked with capturing Grimlock, have failed miserably. Turns out, the
+          Decepticons have brought Sludge to fight Grimlock, using a "sonic
+          lance" to agitate Sludge remotely. The Autobots are able to capture
+          all of the Dinobots, but not within many casualties, destruction, and
+          the Decepticons getting off with some fuel. Rough times, man.
+        </p>
+        <figure style="float: right">
+          <img src="../images/shooting_star-joey_aura.jpg" height="25%" />
+          <figcaption>Joey here has, as the kids say, "aura"</figcaption>
+        </figure>
+        <p>
+          Now we've made it to US 13 (UK 51-52) "Shooting Star!", written by Bob
+          Budiansky, of course. A human named Joey Slick finds Megatron in his
+          gun mode, who later tells him that in his fall back in issue 8, his
+          higher brain functions were disconnected, so he "can no longer think
+          for [himself]. [He] can only react to what [he id] told or asked." A
+          bit of a strange thing to happen from head trauma. Joey uses Megatron
+          (mainly just in his gun mode) to become a "one-man crime wave". When
+          confronting Lomax (the guy that got him into trouble to begin with),
+          Joey throws Megatron to the ground a punches Lomax out. Megatron's
+          impact on the ground reconnected his higher functions, and he almost
+          kills Joey, but Joey's audacity in declaring that Megatron can not
+          take away from him the fact that he punched Lomax earns him enough
+          respect to be kept alive for now.
+        </p>
+        <figure style="float: left">
+          <img src="../images/rock_and_roll_out-mind_bank.jpg" />
+          <figcaption style="width: 20em">
+            Unfortunately, the mind bank does not offer interest on savings
+            accounts
+          </figcaption>
+        </figure>
+        <p>
+          Issue 14 (UK 53-54) "Rock and Roll-Out!" opens with Jetfire undergoing
+          the "Rite of the Autobrand" (replacing his Decepticon insignia with an
+          Autobot one). As part of the rite, Jetfire pours a mixture of every
+          Autobot's fuel into himself. (remember the fuel mixing from the "Rite
+          of Oneness"?) Optimus also reiterates that "by commanding, it is [he]
+          who serve[s] -- for that is what the other Autobots ask of [him]." By
+          now, his idea of what a leader is should be pretty clear. Later,
+          Optimus watches as Wheeljack grabs some "crystalline containment
+          vessels" from the "mind bank". These five each contain the
+          <a href="https://en.wikipedia.org/wiki/Engram_(neuropsychology)"
+            >engrams</a
+          >
+          of an Autobot who volunteered to have their minds "copied" (for
+          various reasons, a believe Optimus more accurately meant
+          "transferred") into the crystals in case extra warriors were needed.
+          With so many Autobots injured, the Ark constructed bodies for these
+          minds to be transferred into, adding five more Autobots to the cast.
+          Wheeljack was worried that after four million years, they might have
+          issues but at least at first they seem to be in working order.
+          Anyways, Shockwave is back and has a "power siphon" that can take the
+          chemical energies from the oil rig and convert it into something
+          called "Energon cubes". This is the first mention of them, or Energon
+          in general for that matter, in the comics. Of course, Energon cubes
+          had already been introduced in the cartoon mini-series over a full
+          year prior to this issue's release. Shockwave (rendered as "Shochwave"
+          in reprints, likely originating from the IDW Classics "remastering")
+          demonstrates that the cubes are highly explosive. The Autobots on the
+          other hand, use Wheeljack-made converters to turn gasoline (provided
+          thanks to Blackrock) into usable fuel. The Decepticons are using some
+          kind of device along with the energy siphon to convert the "sonic
+          energy" from a concert into Energon cubes. Which the Autobots notice
+          because the music suddenly sounds really muffled and scratchy.
+          Considering that the Decepticons don't make themselves known or
+          endanger the humans until the Autobots sever the cable, I honestly
+          don't think the Autobots are necessarily in the right here. I suppose
+          they did pay good money for that concert, but still, as far as
+          Decepticon energy stealing plans go, it's weirdly tame.
+        </p>
+        <p>
+          Issue 15 is "I, Robot-Master!", which doesn't have too much relevant
+          here. Megatron freezes because he's out of power, the government tries
+          to convince the public that the Transformers are machines under the
+          control of the "Robot-Master", Megatron is back with the Decepticons,
+          and most importantly, <b>smoking is bad for you</b>. Issue 16 is
+          "Plight of the Bumblebee!", story by Len Kaminski this time. Shockwave
+          has created an "electro-calcinator module" which when planted in
+          Bumblebee's cerebral cortex would apparently give the Decepticons full
+          control over his autonomic functions. It's not entirely clear why it's
+          called that, but it might have something to do with the alchemical use
+          of "<a href="https://en.wiktionary.org/wiki/calcine#English"
+            >calcine</a
+          >". Bumblebee is off sulking alone because he feels too weak and
+          useless, when the Decepticons attack. Damaged, Bumblebee goes on the
+          run (well, drive) but is found by some humans who get inside his car
+          mode apparently able to override his motor functions using the normal
+          car controls. Bumblebee, who can't transfer or communicate due to the
+          damage, is having quite a plight indeed. Bumblebee stalls so the
+          humans try to fix the engine, and somehow manage to accidentally
+          reconnect the damaged power lines. Eventually the Autobots come to the
+          rescue, and we never get to learn if the electro-calcinator module
+          would've actually worked. Yay?
+        </p>
+        <figure style="float: right">
+          <img src="../images/second_generation-dream.jpg" height="60%" />
+        </figure>
+        <p>
+          Skipping over UK issues 59 and 60 "Robot Buster!", issues 61-62
+          "Devastation Derby!" written by Simon Furman have Buster having
+          nightmares about giant robots. During one of these, he, while asleep,
+          carves an image of an unfamiliar robot into his bedroom door. It seems
+          the Creation Matrix has some withdrawal symptoms. It turns out this
+          design is of an "amalgam model" (what we today would call a
+          <a href="https://tfwiki.net/wiki/Combiner">combiner</a>) something
+          only the Decepticons have been able to create so far. Fancy. Upon
+          seeing the Decepticons (here to attack him because he and Shockwave
+          have beef from the last story), Buster passes out. Soundwave scans his
+          brain and finds that from his time housing the Matrix, he now has a
+          "vision of the future of the Transformers race" locked in his mind,
+          making him going insane and stuff. So Soundwave intentionally let the
+          Autobots take Buster to Optimus rather than killing him. Next is
+          issues 63-65 "Second Generation!" by Simon Furman. In it, Buster is
+          having a nightmare of multiple combiners fighting. Both Optimus and
+          Soundwave believe this to be a message from the Creation Matrix. This
+          issue exists because Hasbro wanted an issue to show off the new
+          special teams assortment of toys, but the comic was a ways away from
+          introducing them. In that sense, the message is not from the Matrix,
+          but in fact from an even higher power speaking through it, The
+          Licensor. Optimus and Buster use a mind-link to enter a shared dream
+          world, while Shockwave watches using the Matrix energy extracting
+          thing to create holograms of the dream somehow. It's not really
+          explained. They dream of the Special Teams and now both the Autobots
+          and Decepticons are trying to make them to get the upper-hand.
+          Soundwave sets up a meeting between Megatron and Shockwave in hopes of
+          creating a combined Decepticon leadership for this new generation.
+          He's eventually able to convince them to stop fighting and work
+          together... for the moment.
+        </p>
+        <p>
+          US issues 17-18 (UK 66-69) is "Return to Cybertron Part" once more by
+          Bob Budiansky. Not a ton relevant here. We learn that on Cybertron,
+          the Decepticons capture and smelt down Transformers to use as raw
+          material for new Transformers. Presumably new Transformers means new
+          bodies for existing minds, considering the lack of Creation Matrix. We
+          also have the first instance of a Space Bridge in the comic, allowing
+          a group of Autobots to come to Earth before it is destroyed. Issue 19
+          (UK 70-71) "Command Performances!" starts with Optimus introducing
+          Omega Supreme, an Autobot built by Grapple and given life by the
+          Creation Matrix designed to protect the Ark. You may think this goes
+          directly against what Optimus decided in "Crisis of Command!" and
+          you'd be right. The US comic ignores the UK comic, so inconsistences
+          like this do occur. The issue also has Optimus successfully scan
+          Devastator while he's combining, which will be needed to create the
+          Autobot combiners later. Issue 20 (UK 72-73) "Showdown!" has not much
+          of note for this discussion, which means we've reached the end of this
+          material.
+        </p>
+      </div>
+    </div>
+
+    <div class="section" id="Discussion and Analysis" level="2">
+      <h2>Discussion and Analysis</h2>
       <p>
-        The vast digital entity aspects of <i>Neuromancer</i>'s Matrix do seem
-        present in Budiansky's. The timing means it is certainly possible this
-        influenced him, there is no evidence he was even aware of the book at
-        the time.
+        So, that was a lot of material. Some of it that I mentioned probably
+        doesn't seem horribly relevant to the topic. To wrap things up, I'm
+        going to try and make a more cleanly digestible summary, split into what
+        I've identified (as of now; these everything is subject to change) as
+        the three major (and highly interconnected) aspects of the Matrix. These
+        being:
       </p>
-      <p>
-        So instead, let's take a look at some of the other definitions of
-        "matrix". Here's a few promising definitions.
-      </p>
-      <blockquote>
+
+      <ul>
+        <li>
+          Life; creation, divine energies, matter (primarily metal) manipulation
+        </li>
+        <li>Leadership; a symbol of, and facilitator towards, leadership</li>
+        <li>
+          Divination; a source of knowledge, wisdom, understanding, and
+          communication with and through non-physical planes
+        </li>
+      </ul>
+
+      <div class="section" id="Life" level="3">
+        <h3>Life</h3>
+        <p>
+          Probably the most immediately obvious one as of now, the Creation
+          Matrix is explicitly the source of Transformers life. What exactly
+          constitutes the "life" of a Transformer is a bit of a difficult
+          question to tackle. If the Matrix is the unique source of Transformers
+          life, anything that can be made without it must then not be
+          Transformers life. This rules out:
+        </p>
         <ul>
-          <li>1. The cavity or mold in which anything is formed.</li>
-          <li>2. (archaic) the uterus.</li>
+          <li>The body, including transformation schema</li>
+          <li>The physical brain module</li>
           <li>
-            3. The metaphorical place where something is made, formed, or given
-            birth.
-          </li>
-          <li>
-            4. (biology) The material or tissue in which more specialized
-            structures are embedded.
-          </li>
-          <li>8. A table of data.</li>
-          <li>
-            9. (mathematics, graph theory) A rectangular arrangement of numbers
-            or terms having various uses such as transforming coordinates in
-            geometry, solving systems of linear equations in linear algebra and
-            representing graphs in graph theory.
-          </li>
-          <li>
-            12. (electronics) A grid-like arrangement of electronic components,
-            especially one intended for information coding, decoding or storage.
-          </li>
-          <li>
-            18. (dyeing) The five simple colours (black, white, blue, red, and
-            yellow) from which all the others are formed.
+            The basic programming, that is, some sense of purpose, identity, and
+            innate knowledge
           </li>
         </ul>
-      </blockquote>
-      <p>
-        Well that's a lot. But there are clearly common threads between them.
-        The etymology of the word can help explain where all these definitions
-        come from. The English word "matrix" comes from either the Old French
-        word "matrice" ("pregnant animal") or the Latin word "mātrīx" (dam (a
-        non-human animal kept for breeding), womb). Both are ultimately from the
-        Latin word
-        <a href="https://en.wiktionary.org/wiki/mater#Latin">"mater"</a>
-        (mother) and the ending
-        <a href="https://en.wiktionary.org/wiki/-trix#Latin">"-īx"</a>, which
-        creates a feminine
-        <a href="https://en.wikipedia.org/wiki/Agent_noun">agent noun</a>. So,
-        in a somewhat literal sense, "matrix" means "an entity that acts as a
-        mother does". So perhaps the most useful of the above definitions is 3,
-        "The metaphorical place where something is made, formed, or given
-        birth." Many of the other definitions are simply enough to find the
-        connection, but another useful idea is that of the mathematical matrix.
-      </p>
-      <p>
-        Definition 9 explains the mathematical concept of a matrix in a rather
-        broad form. The most familiar form of a mathematical matrix is as a
-        simply grid of numbers. The idea of using a rectangular array of numbers
-        to solve linear equations predates the name "matrix" by over 1900 years.
-        The earliest known use of the method (as well as what is now typically
-        called
-        <a href="https://en.wikipedia.org/wiki/Gaussian_elimination"
-          >Gaussian elimination</a
-        >) is found in
-        <a
-          href="https://en.wikipedia.org/wiki/The_Nine_Chapters_on_the_Mathematical_Art"
-          ><i>The Nine Chapters on the Mathematical Art</i></a
-        >, a Chinese book from no later than 93CE. The modern name 'matrix' was
-        coined in 1850 by the English mathematician
-        <a href="https://en.wikipedia.org/wiki/James_Joseph_Sylvester"
-          >James Joseph Sylvester</a
-        >. Sylvester described a matrix as being a common parent from which
-        multiple
-        <a href="https://en.wikipedia.org/wiki/Minor_(linear_algebra)"
-          >minors</a
-        >
-        arise. This definition is where the idea of a matrix as a grid of data
-        or components comes from. (I will spare you a more in-depth look at
-        linear algebra for now)
-      </p>
-      <p>
-        So what is the Creation Matrix then? Well, first of all, its redundant.
-        The nature of a matrix is creation. However, considering the target
-        audience was likely not very well-read (literal children), the added
-        descriptor was probably a wise choice. Back to Budiansky's quote from
-        earlier, he wrote in the Matrix as a way to explain how new Transformers
-        are created when their species lacks any female members. The answer he
-        came up with then, is a matrix, that is, a womb.
-        <em style="font-weight: bold"
-          >The Creation Matrix is the literal and metaphorical mother of all
-          Transformers.</em
-        >
-      </p>
-    </div>
+        <p>
+          To get some idea of what exactly the "life" infused by the Matrix is,
+          we can simply look at the difference between the newly created
+          Constructions and the unliving Jetfire. The Constructions are far from
+          blank slates. They already seem to have enough knowledge programmed in
+          to be fully functioning Decepticons. On the other hand, Jetfire seems
+          fully capable of recognizing and executing orders from Shockwave, but
+          has no real sense of "personality". Recall what Wheeljack said in "The
+          Wrath of Grimlock!" regarding Optimus' headless body: "without a brain
+          module, a Transformer is just mere circuitry, manoeuvrable by a
+          computer signal." The Transformers are able to create relatively
+          advanced artificial intelligences, but require the use of the Matrix
+          to infuse that programming with the "spark" of life. It's important to
+          note that the Matrix does not seem to create the full programming of a
+          Transformer, but rather provide the "soul" to an existing (or later
+          imprinted) digital mind. Essentially, the entire body
+          <em>and mind</em> of a Transformer is made artificially, and then the
+          Creation Matrix supplies the final component of the "life", "soul", or
+          as we will know it later, the "spark". What exactly the "spark" is and
+          how it interacts with the physical body and digital programming is a
+          difficult question to answer.
+        </p>
+        <p>
+          The mind-body problem (spark-chassis problem?) is, of course, a rather
+          large topic of philosophical discussion. We know that the Transformers
+          function largely on electromagnetic systems, not too dissimilar from
+          humans' nervous systems. While the description of the Creation Matrix
+          as a program would seem to imply that it is simply creating sentience
+          through advanced computation, there's an easy to miss moment in
+          "Brainstorm!" that strongly suggests there is more to it than meets
+          the eye. When Buster transfers the Matrix back to Optimus in issue it
+          is explicitly done through use of an electromagnetic path. When
+          Optimus controls his body when his head gets near, it is done with
+          radio waves. But in "Brainstorm!", when Buster uses the Matrix to
+          disassemble part of a bike, it's through "invisible waves of
+          alien-born energy [projected] from the core of [his] brain". The
+          Matrix is not itself electromagnetic. It is also far from being an
+          ordinary program. It can be transferred into the brain of a human. It
+          is also seemingly a solely unique entity, in that it cannot be copied
+          as an ordinary program can be. While both the metal of the body and
+          the electrical signals of the mind are physical in nature, the
+          Creation Matrix and the life it imbues are made of a substance
+          unfamiliar to us. Perhaps a substance that is entirely non-physical.
+        </p>
+        <p>
+          It seems to me then, that the "life" of a Transformer is essentially a
+          soul. It is also my view that these sparks are of the same substance
+          as the Matrix itself. The Matrix is able to control "unliving" metal,
+          but unable to control "living" metal. This would be because "living"
+          metal, that is, metal being controlled by a spark, is already being
+          controlled by an entity of the same nature as the Matrix. That is to
+          say, when the Creation Matrix brings life to a Transformer it splits
+          off a part of itself which then connects to and controls the metal
+          brain module (and by extension, the body) of the Transformer. The
+          programming of the brain acts as the intermediary between the
+          non-physical spark and the physical body and wider world beyond.
+          Without the higher brain functions, the spark has no access to the
+          body. Without the spark, the programming is limited to the
+          non-sentient state we saw of Jetfire in "Brainstorm!" and Megatron in
+          "Shooting Star!".
+        </p>
+        <div class="section" id="Paracelsus" level="4">
+          <h4>Paracelsus</h4>
+          <p>
+            <a href="https://en.wikipedia.org/wiki/Paracelsus">Paracelsus</a>
+            (1493-1541) is perhaps most well known as the "father of
+            toxicology", a while his contributions to medicine through chemistry
+            and alchemy are extremely important, for this I care about his
+            metaphysics. Reading from
+            <a href="https://archive.org/details/in.ernet.dli.2015.63939"
+              >"Paracelsus Selected Writings"</a
+            >, edited by Jolande Jacobi and translated from German into English
+            by Norbert Guterman, on pages 87 and 88,
+            <figure class="quote">
+              <blockquote>
+                "The matrix is invisible and no one can see its primal
+                substance; for who can see that which was before him? All of us
+                come from the matrix, but no one has ever seen it because it
+                existed before man. And even though man comes from it, and men
+                are born from it again and again, no one has seen it. The world
+                was born from the matrix, as was man and all other living
+                creatures; all this has come out of the matrix.... Before heaven
+                and earth were created, the Spirit of God brooded upon the water
+                and was carried by it. This water was the matrix; for it is in
+                the water that heaven and earth were created, and in no other
+                matrix. By it the Spirit of God was home, that is to say, that
+                Spirit which lives in man, and which is lacking in other
+                creatures. For the sake of this Spirit man has been created; the
+                Spirit of God lives in man so that God need not live alone.
+                Therefore the Spirit of God comes to dwell in man, and is of God
+                and returns to God." - Paracelsus, edited and translated
+              </blockquote>
+            </figure>
+            This is the first of many passages from Paracelsus that will be used
+            in this series. In this passage the "Spirit of God" is defined as
+            the spirit which lives in man but is lacking in other creatures.
+            This should be reminiscent of the somewhat subtle difference between
+            living and unliving metal beings. On the other hand, this passage
+            also highlights a rather important difference between the sparks of
+            the Transformers and the spirits of humans; the Creation Matrix and
+            the life it brings have easily identified empirical evidence. That
+            is to say, the Transformers know as a scientific certainty that they
+            not only have souls, but also that they come from a singularly
+            unique entity. The added certainty and yet simultaneously added
+            potential this gives the Transformers in contrast to humans and
+            other species will continue to be a major theme.
+          </p>
+        </div>
+        <div class="section" id="A Model of a Transformer" level="4">
+          <h4>A Model of a Transformer</h4>
+          <figure style="float: right">
+            <img src="../images/levels of mind.jpg" height="80%" />
+            <figcaption>My awful attempt at a diagram</figcaption>
+          </figure>
+          <p>
+            My model of the Transformers' mind-body situation is something of a
+            mixture between substance dualism, hylomorphism, and interactionism.
+            More precisely, I take a stance not really of dualism, but of a
+            continuum of three distinct sections. From the physical interactions
+            of the brain comes the non-physical patterns that are the mind
+            (emergence or hylomorphism). From the mind and the power of the
+            Creation Matrix comes the spark, which exists not as matter nor
+            patterns of change in matter, but as a substance of its own
+            (substance dualism). This spark interacts mutually with mind, just
+            as the mind interacts mutually with the body (interactionism). Thus,
+            the mind is the nexus of being, which would seem at least to me, to
+            line up with lived experience. Fundamentally, humans and
+            Transformers are the same in this regard. Metal/flesh interacts with
+            the world as patterns of electrical and chemical signals change over
+            time, a process that we call our mind, all the while it is connected
+            to a higher plane/realm of divine essence/abstraction/Platonic
+            form/mathematical truth/etc. Maybe.
+            <b>You come to your own conclusions, please.</b>
+          </p>
+          <p>
+            Identity is of course also a major question with regards to the
+            soul. If a Transformer's identity were to be solely comprised of
+            their mind programming and body, the issue quickly arises that
+            creation, alteration, and copying of that identity would be rather
+            trivial. This would break the perceived continuity and singularity
+            of personal identity. It will also raise the storytelling problem of
+            justifying the Decepticons not just creating a huge army of new
+            Transformers. That then is the core reason why the Transformers must
+            have a clearly supernatural origin of life. If they are to be
+            mechanical beings that are constructed, they must then have that
+            additional limitation, otherwise it may trivialize their lives
+            within the story. This is part of the reason why I believe that the
+            five Autobots from the mind bank had their minds transferred rather
+            than copied. The other major reason is that, as I described earlier,
+            I believe that the spark of a Transformer is a microcosmic
+            reflection of the macrocosm that is the Matrix. Just as the Matrix
+            cannot be copied but only transferred, so too can the spark only be
+            transferred. Perhaps the actual data within the brain operates
+            similar to a
+            <a
+              href="https://en.wikipedia.org/wiki/Pointer_(computer_programming)"
+              >pointer</a
+            >
+            (although in reverse, so maybe more like an index), where the spark
+            interfaces with the specific program that has most recently received
+            the data. A kind of gateway to the specific part of the higher
+            realm, rather than somehow storing the spark within the brain
+            itself. This would also more feasibly allow the Matrix to exist in
+            Buster's brain, as the "gateway" may not necessarily be a
+            particularly complex data construct. The idea of a uniquely singular
+            informational construct reminds me of
+            <a href="https://scpwiki.com/scp-5109"
+              >SCP-5109 "The One-Time Password"</a
+            >.
+          </p>
+          <p>
+            One more thing in regards to the metal manipulation. While it is
+            obvious that the spark-less robots are capable of moving through
+            mechanical means, and that the Transformers also use many of the
+            same mechanisms, I still believe that the spark plays a part in
+            directly manipulating the metal of the body. As I said before, the
+            spark renders unliving metal living, and therefore unable to be
+            controlled by the Matrix. In theory, this is because it is already
+            being controlled by the spark, which is the same kind of thing (or a
+            child/part of) the Matrix. As demonstrated by Snarl's survival from
+            the bombing in "Dinobot Hunt!", it seems this also has some effect
+            on the fundamental molecular structure of the material. The spark's
+            control over the metal would also serve to explain why the
+            Transformers seem to have significantly stronger, more durable, and
+            faster bodies than the materials and vehicles they are made of would
+            suggest.
+          </p>
+        </div>
+      </div>
 
-    <h2>Behold, the Constructicons!</h2>
-    <div>
-      <figure style="float: right">
-        <img
-          src="../images/next_best_thing-opening.jpg"
-          height="50%"
-          width="100%"
-        />
-        <figcaption>
-          Optimus heads apparently shrivel up when away from their body.
-        </figcaption>
-      </figure>
-      <p>
-        We now return to <em>The Transformers</em>, where our UK adventures have
-        merged with where we left of in the US comic. US issue 9 (UK 33-34)
-        "DIS-Integrated Circuits!" features the introduction of the robot-hating
-        human super-villain Circuit Breaker as well as the partnership between
-        the Autobots and the unrealistic sane and reasonable president of
-        Blackrock Enterprises G. B. Blackrock. None of which really matters
-        here. We only care about the two pages in the issue that are about the
-        Matrix. Here, the Americans get confirmation for the first time that
-        Optimus Prime had transferred the Creation Matrix into a human.
-        (Although it still doesn't say who) We also see the Decepticon brain
-        modules, although they look pretty different from how they did in "The
-        Wrath of Guardian". Meanwhile, Buster has another Brain Blast,
-        levitating some stuff, and coming to a sudden, profound understanding of
-        how to fix a car engine. Rather helpful.
-      </p>
+      <div class="section" id="Leadership" level="3">
+        <h3>Leadership</h3>
+        <p>
+          The Creation Matrix is held by the current Autobot leader, passed down
+          from one to the next. It then also acts as a symbol of leadership, it
+          is the unique object that denotes which Transformer is burdened and
+          trusted to lead. In a sense, <b>the Autobots are a matriarchy</b>. Not
+          in the sense a human society can be, as the Transformers lack any
+          female members, but in that the leader is the sole individual who
+          posses the Matrix, that is, the womb. As leader of the Autobots and
+          bearer of the Matrix, Optimus Prime is the designated mother of the
+          species.
+        </p>
+        <p>
+          What exactly makes one a good leader and worthy of leadership will be
+          the main focus of <em>The Movie</em> when that part arrives. For now
+          however, we can see the seeds of the future are already being buried
+          here in the past. The most blatant story for this topic is "Crisis of
+          Command!", which rather directly tackles Optimus' struggles with
+          leadership. Quoting directly from that story, "He (Optimus) was
+          trusted with the Creation Matrix because he held life more important
+          than power." The Matrix is an extremely powerful object, as Prowl's
+          idea to create an army of Ultimate Autobots shows. Optimus is "worthy"
+          to possess the Matrix precisely because he does not desire power, he
+          is not a warrior, he does not lead because he longs to be in command.
+          The Venn diagram of people who want the Matrix and people who are
+          worthy of carrying it is just two non-overlapping circles. To refuse
+          to be a warrior is sloth and cowardice. To choose to be a warrior is
+          wrath and zealousness. The Matrix belongs to those who will fight for
+          life above all else. Optimus' doubt and guilt also shine through. A
+          balance between cowardice and zealousness is moderation of doubt,
+          guilt, and shame. To know when to stop questioning and start doing.
+        </p>
+        <p>
+          "Crisis of Command!" also briefly and vaguely touches on the idea that
+          being leader is in some way Optimus' "destiny". The idea of destiny
+          and, in contrast, free will, will become a larger question in later
+          parts. A question that will span not just leadership, but also the
+          nature of time, the soul, god, existence itself, and Munky.
+        </p>
+      </div>
 
-      <p>
-        Issue 10 (UK 35-36) is titled "The Next Best Thing to Being There!" and
-        opens with an interesting conversation between Optimus and Shockwave.
-        Shockwave argues that Optimus as, and this is the word he uses, the
-        "parent" of the new Decepticons should feel pride. Optimus instead
-        loathes Shockwave, but even more himself for being somewhat responsible
-        for the Transformers' presence on Earth. Shockwave's very direct use of
-        the word "parent" seems to consider Optimus as a kind of mother to the
-        new Transformers, as the womb that is the Creation Matrix was inside his
-        head after all. His loathing of Shockwave for "forcing [him] to be a
-        part of this obscene act" positions Shockwave's actions as akin to rape,
-        a topic perhaps unexpected in a children's toyline tie-in comic. We see
-        the brain modules (now more closely resembling the ones in "The Wrath of
-        Guardian") being placed into some kind of casing, encoded with their
-        "functions" and "ultimate purpose", undergoing some kind of energizing
-        process (or becoming "fully enlarged" as Shockwave confusingly puts it),
-        and then placed into the constructed bodies. The result is, as you may
-        have guessed from the number six, the Constructicons. Notably, these
-        newborn Transformers are already fully aware of their purpose as
-        Decepticons, and of Shockwave's role as their commander. No crying
-        infants here, Transformers come fully(ish) matured. Optimus thinks that
-        while he is helpless to interfere, he must "bear the burden of
-        responsibility for the evil they inflict". This somewhat absurd sense of
-        guilt would become the staple flaw of Optimus Prime across many versions
-        of the character. With the rape analogy, this guilt seems perhaps a bit
-        more nuanced. A bit later, we Shockwave reveals to Optimus that he's
-        constructed a body for a seventh new Decepticon, one he calls Jetfire.
-        He needs only to imbue it with life using the Creation Matrix in
-        Optimus' head. Meanwhile Buster, who actually has the Matrix in his
-        head, has learned to control his ability to move metal objects, and
-        apparently now understand them as if they were a part of himself. Wild
-        thing, that Matrix. Skipping through the adventures of Huffer and Bomber
-        Bill against the Constructicon combiner Devastator, the issue ends with
-        Shockwave starting to catch on that Optimus no longer has the Matrix,
-        and so has no reason to be kept alive. Uh oh!
-      </p>
-      <figure style="float: right">
-        <img src="../images/brainstorm-jetfire_disassembled.jpg" height="60%" />
-        <figcaption>They're doing this to me tomorrow.</figcaption>
-      </figure>
-      <p>
-        Issue 11 (UK 37-38) is titled "Brainstorm!" and opens with Buster laying
-        in bed reading an "Advanced Physics" book thinking about his strange new
-        powers while levitating a bunch of metal stuff. Shockwave learns the
-        Creation Matrix is inside Buster. The Autobots have Shockwave's place
-        tapped, so they now also know. (Although Ratchet probably could've
-        figured it out on his own) The Autobots send Bumblebee and Bluestreak to
-        find him, and Laserbeak follows. Then, Shockwave programs the lifeless
-        body of Jetfire to capture Buster. Jetfire proves to be a bit too much
-        for the two Autobots, but Bumblebee notices that he (or rather, it) does
-        not react with pain when shot. Bumblebee concludes that it must then be
-        unliving metal, which means the Creation Matrix can control it. (So
-        apparently that power was known by the Autobots already) With some
-        convincing, Buster eventually manages to use the Matrix to completely
-        disassemble Jetfire. Bumblebee removes Jetfire's brain, and Buster
-        reassembles it into jet mode. Elsewhere, the Autobots march (well,
-        drive) toward the Decepticon base, as Shockwave now knowing Optimus does
-        not have the Matrix, prepares to execute the Autobot leader.
-      </p>
-      <p>
-        Issue 12 (UK 39-40) "Prime Time!" is the final issue of this Matrix
-        storyline. Shockwave has discovered the tapped phone, but chooses to
-        allow his plan to drop Optimus' head into a swamp to be overheard by the
-        Autobots. Jetfire, now reprogrammed by Buster, brings Buster to
-        Shockwave in a plan to to try and help save Optimus. However, Jetfire
-        gets into some trouble with the Air Force, and its evasive manuevers end
-        up knocking Buster unconscious. Without Buster to control it, Jetfire
-        obeys Shockwave hands over Buster's unconscious body, then takes Prime's
-        head and drops it into the swamp. The Autobots are there waiting and
-        bring the head to his body. Once close enough, the head takes
-        radio-control of the body and reattaches itself. Optimus promptly starts
-        shooting the Autobots. Some Decepticons arrive and inform the Autobots
-        that Optimus obeys them now. Darn. Buster wakes up finding himself
-        strapped to a table with some drills slowly approaching his head. He
-        (and we) also learn that the actual head of Optimus Prime is still in
-        the assembly plant and the one attached to his body is, of course, a
-        fake. Jetfire returns and Buster uses the Matrix to override Shockwave's
-        programming, commanding Jetfire to "smash Shockwave" and then take the
-        real Optimus head to his body. The real Optimus head connects to the
-        body with radio-control, rips off the fake one, and finally restores his
-        full form. And then he beats the shit out of the Decepticons. Hell yeah!
-        Shockwave tries to fight him, but ends up sinking in the swamp. Optimus
-        rescues Buster and uses an "electromagnetic path" to transfer the
-        Creation Matrix back into his mind. The comic ends by promising the next
-        issue will feature the return of Megatron, and also be the "Weirdest
-        Transformers Story Yet!". At the time that was not
-        <em>that</em> high of a bar. Today, that would be one hell of a claim.
-      </p>
-      <p>
-        The next issue of the UK comic would not be that promised "Weirdest
-        Story". Issue 13 of the US run wouldn't come until issue 51. So now we
-        have a 10 issue run of UK stories from issues 41-50. First up, issue 40
-        is "Christmas Breaker!", a Christmas issue published December 21st of
-        1985. There's nothing Matrix related here, but given that I am writing
-        this on December 23rd of 2026, it would be strange not to mention it.
-        Issues 42-44 "Crisis of Command!" written by Mike Collins (parts 1 and
-        3) and James Hill (part 2) opens with Prowl and Jazz arguing over
-        whether the Matrix should be used to wipe out the Decepticons. Prowl
-        says yes, Jazz says no. Prowl wants to create an army of "Ultimate
-        Autobots" designed as fighters. Optimus sides with Jazz, claiming that
-        the Creation Matrix is sacred and he will not have it perverted. Optimus
-        says that bringing all-out war to Earth would be too high a price, and
-        that they should be protecting the Earth and its people. Optimus
-        questions if he is truly fit to lead, given the recent failures and
-        current discontent. Ravage is watching Optimus all the while, and
-        intentionally trips the Ark's alarms. Ravage is captured but apparently
-        due to his "electromagnetic emission shielding" he can just leave the
-        security cell. All according to Soundwave's plan. Bumblebee decides that
-        since Optimus is under so much stress, he should just try and pursue
-        Ravage on his own. Without telling anyone. He's not the brightest.
-        Ravage allows himself to be chased into a trap the Decepticons had set.
-        The Decepticons take Bee prisoner, and demand Optimus show up to get him
-        alone. So Optimus agrees to go into the obvious trap, because poor
-        little Bumblebee is in trouble. He is attacked, of course, and while he
-        is down he remembers what he said earlier to Prowl "I am not a warrior
-        by choice!" and what Emirate Xaaron said to him so long ago when
-        bestowing his rank upon him... Wait. Who is Emirate Xaaron.
-      </p>
-    </div>
-
-    <h2>Of Leadership</h2>
-    <div>
-      <figure style="float: right">
-        <img src="../images/crisis_of_command-sad_prime.png" />
-        <figcaption>:( man...</figcaption>
-      </figure>
-      <p>
-        The "Til All Are One Compendium" for some reason places the prose story
-        "State Games" from the UK 1986 Annual and the comic story "And There
-        Shall Come...a Leader!" in that order, immediately after US issue 4 for
-        some ungodly reason. The 1985 annual released in late 1985, probably a
-        little bit before the first part of "Crisis in Command!", so now it's
-        time to go back and look at it. "And There Shall Come...a Leader!"
-        written by Simon Furman is a prequel story taking place on Cybertron in
-        the early days of the war, just before Optimus Prime was made leader of
-        the Autobots. Optimus laments how the pesky Autobot politics of the
-        Council of Autobot Elders forces him to stand by and let his comrades
-        die. Emirate Xaaron manages to convince the High Council to give full
-        control of the Autobot forces to one warrior, specifically, Optimus
-        Prime. As Xaaron tells him, "The fate of the Autobots is in your hands
-        now". Megatron makes his advance on Iacon Central but is met by the
-        Autobots, now led by Optimus, on a bridge. The Autobots do not do very
-        well. But down below, Gears and some others are ready to collapse the
-        bridge. Apparently they had been weakening it without Council approval
-        for a while. Optimus is shot by Megatron and tells the Autobots to
-        retreat without him. The bridge is blown up, but Windcharger saves
-        Optimus using his magnetic powers. Megatron surely could not have
-        survived that, so all is good. Well except that Megatron did survive.
-        And so as Optimus is nearly defeated in his attempt to save Bumblebee,
-        he remembers what Xaaron said to him, "The fate of the Autobots is in
-        your hands now". So he goes beast mode (not like that) and takes out the
-        trio of Decepticon jets with ease. As the narration says
-        <figure class="quote">
-          <blockquote>
-            "Starscream could never be a leader! He has not the spark of
-            command, the mark of destiny! Optimus has all this - and
-            <span style="font-weight: bold">more!</span> He was trusted with the
-            Creation Matrix because he held life more important than power. "I
-            am not a warrior by choice," he'd said. But he is a leader. He is
-            what necessity asks of him!"
-          </blockquote>
-        </figure>
-        Some might even say, he has "The Touch". (subtle foreshadowing)
-        Bumblebee seems to agree, saying to Soundwave
-        <figure class="quote">
-          <blockquote>
-            "You have no compassion, no honour - not even amongst yourselves!
-            You could never <em>lead</em> like Optimus!"
-          </blockquote>
-        </figure>
-        Optimus succeeds in saving Bumblebee, and with newfound confidence
-        declares he will not pervert the Matrix, because
-        <figure class="quote">
-          <blockquote>
-            "A leader is more than a being who eliminates opposition, more than
-            an engine of annihilation! It is compassion for the beings who roam
-            this planet that puts us above the Decepticons!"
-          </blockquote>
-        </figure>
-      </p>
-      <p>
-        Issues 45 and 46 are "The Icarus Theory" written Simon Furman. The story
-        follows an employee of
-        <a
-          href="https://breezewiki.com/marvel/wiki/Roxxon_Energy_Corporation_(Earth-616)"
-          >Roxxon Oil</a
-        >
-        named Professor Peter Anthony Morris. Morris is a bit disgruntled, to
-        say the least. He believes the Transformers are machines created by
-        Blackrock controlled using something similar to his own creation, the
-        "neural relay link". While fishing in a fish-less artificial lake, he
-        catches on something. It turns out to be the body of Swoop, which he
-        controls with his neural relay link, gets a little carried away and
-        accidentally kills a guard, and then goes to attack the Autobots.
-        Optimus is able to exploit Swoops hatred of authority to reawaken him,
-        and he regains control. Morris, now realizing the Transformers are
-        thinking and feeling beings (and internalizing the fact he killed a man)
-        begs for forgiveness. Optimus forgives him due to his insightfulness,
-        but still questions how a human was able to control a being given life
-        by the Creation Matrix. This question would go unanswered. Then Swoop
-        goes crazy and flies off. Morris uses the neural relay link to bring him
-        back, Ratchet finds that in the four million years in the swamp, Swoop's
-        cybo-<a href="https://en.wikipedia.org/wiki/Dendrite">dendrons</a> to
-        corrode, sending him into a "primal fury". Optimus realizes this means
-        the same will occur with the other four Dinobots.
-      </p>
-      <p>
-        Issues 47-50 are "Dinobot Hunt!", once again written by Simon Furman.
-        First to be hunted is Snarl, who is initially buried peacefully in the
-        sand, before some soldiers bother him and he goes on a rampage in
-        instinctual self-defense. Snarl is captured thanks to the use of an
-        experimental disintegration bomb made by the US military, which succeeds
-        in incapacitating him, but his survival seems to suggest whatever he is
-        made of is not a molecular structure the scientists creating the bomb
-        had anticipated. Which implies the Cybertronian metal is rather hugely
-        different from any Earth metal. Maybe has something to do with it being
-        "living" metal. Sludge is hanging out in a swamp, apparently his
-        instincts lead him to "eating" (vaporize) local plant life, while a news
-        crew films him. Eventually, the Decepticons end up taking him down.
-        Elsewhere, a couple of cowboys on horseback are trying to wrangle up
-        Slag. We learn that at some point off-panel, Jetfire had been given life
-        by Optimus Prime using the Creation Matrix, and is now working with the
-        Autobots. He still has a Decepticon insignia though, which Ironhide does
-        not appreciate. They succeed in capturing Slag, with difficultly. The
-        C-team in Canada, tasked with capturing Grimlock, have failed miserably.
-        Turns out, the Decepticons have brought Sludge to fight Grimlock, using
-        a "sonic lance" to agitate Sludge remotely. The Autobots are able to
-        capture all of the Dinobots, but not within many casualties,
-        destruction, and the Decepticons getting off with some fuel. Rough
-        times, man.
-      </p>
-      <p>
-        Now we've made it to US 13 (UK 51-52) "Shooting Star!", written by Bob
-        Budiansky, of course. A human named Joey Slick finds Megatron in his gun
-        mode, who later tells him that in his fall back in issue 8, his higher
-        brain functions were disconnected, so he "can no longer think for
-        [himself]. [He] can only react to what [he id] told or asked." A bit of
-        a strange thing to happen from head trauma. Joey uses Megatron (mainly
-        just in his gun mode) to become a "one-man crime wave". When confronting
-        Lomax (the guy that got him into trouble to begin with), Joey throws
-        Megatron to the ground a punches Lomax out. Megatron's impact on the
-        ground reconnected his higher functions, and he almost kills Joey, but
-        Joey's audacity in declaring that Megatron can not take away from him
-        the fact that he punched Lomax earns him enough respect to be kept alive
-        for now.
-      </p>
-      <p>
-        Issue 14 (UK 53-54) "Rock and Roll-Out!" opens with Jetfire undergoing
-        the "Rite of the Autobrand" (replacing his Decepticon insignia with an
-        Autobot one). As part of the rite, Jetfire pours a mixture of every
-        Autobot's fuel into himself. (remember the fuel mixing from the "Rite of
-        Oneness"?) Optimus also reiterates that "by commanding, it is [he] who
-        serve[s] -- for that is what the other Autobots ask of [him]." By now,
-        his idea of what a leader is should be pretty clear. Later, Optimus
-        watches as Wheeljack grabs some "crystalline containment vessels" from
-        the "mind bank". These five each contain the
-        <a href="https://en.wikipedia.org/wiki/Engram_(neuropsychology)"
-          >engrams</a
-        >
-        of an Autobot who volunteered to have their minds "copied" (for various
-        reasons, a believe Optimus more accurately meant "transferred") into the
-        crystals in case extra warriors were needed. With so many Autobots
-        injured, the Ark constructed bodies for these minds to be transferred
-        into, adding five more Autobots to the cast. Wheeljack was worried that
-        after four million years, they might have issues but at least at first
-        they seem to be in working order. Anyways, Shockwave is back and has a
-        "power siphon" that can take the chemical energies from the oil rig and
-        convert it into something called "Energon cubes". This is the first
-        mention of them, or Energon in general for that matter, in the comics.
-        Of course, Energon cubes had already been introduced in the cartoon
-        mini-series over a full year prior to this issue's release. Shockwave
-        (rendered as "Shochwave" in reprints, likely originating from the IDW
-        Classics "remastering") demonstrates that the cubes are highly
-        explosive. The Autobots on the other hand, use Wheeljack-made converters
-        to turn gasoline (provided thanks to Blackrock) into usable fuel. The
-        Decepticons are using some kind of device along with the energy siphon
-        to convert the "sonic energy" from a concert into Energon cubes. Which
-        the Autobots notice because the music suddenly sounds really muffled and
-        scratchy. Considering that the Decepticons don't make themselves known
-        or endanger the humans until the Autobots sever the cable, I honestly
-        don't think the Autobots are necessarily in the right here. I suppose
-        they did pay good money for that concert, but still, as far as
-        Decepticon energy stealing plans go, it's weirdly tame.
-      </p>
-      <p>
-        Issue 15 is "I, Robot-Master!", which doesn't have too much relevant
-        here. Megatron freezes because he's out of power, the government tries
-        to convince the public that the Transformers are machines under the
-        control of the "Robot-Master", Megatron is back with the Decepticons,
-        and most importantly, <b>smoking is bad for you</b>. Issue 16 is "Plight
-        of the Bumblebee!", story by Len Kaminski this time. Shockwave has
-        created an "electro-calcinator module" which when planted in Bumblebee's
-        cerebral cortex would apparently give the Decepticons full control over
-        his autonomic functions. It's not entirely clear why it's called that,
-        but it might have something to do with the alchemical use of "<a
-          href="https://en.wiktionary.org/wiki/calcine#English"
-          >calcine</a
-        >". Bumblebee is off sulking alone because he feels too weak and
-        useless, when the Decepticons attack. Damaged, Bumblebee goes on the run
-        (well, drive) but is found by some humans who get inside his car mode
-        apparently able to override his motor functions using the normal car
-        controls. Bumblebee, who can't transfer or communicate due to the
-        damage, is having quite a plight indeed. Bumblebee stalls so the humans
-        try to fix the engine, and somehow manage to accidentally reconnect the
-        damaged power lines. Eventually the Autobots come to the rescue, and we
-        never get to learn if the electro-calcinator module would've actually
-        worked. Yay?
-      </p>
-      <p>
-        Skipping over UK issues 59 and 60 "Robot Buster!", issues 61-62
-        "Devastation Derby!" written by Simon Furman have Buster having
-        nightmares about giant robots. During one of these, he, while asleep,
-        carves an image of an unfamiliar robot into his bedroom door. It seems
-        the Creation Matrix has some withdrawal symptoms. It turns out this
-        design is of an "amalgam model" (what we today would call a
-        <a href="https://tfwiki.net/wiki/Combiner">combiner</a>) something only
-        the Decepticons have been able to create so far. Fancy. Upon seeing the
-        Decepticons (here to attack him because he and Shockwave have beef from
-        the last story), Buster passes out. Soundwave scans his brain and finds
-        that from his time housing the Matrix, he now has a "vision of the
-        future of the Transformers race" locked in his mind, making him going
-        insane and stuff. So Soundwave intentionally let the Autobots take
-        Buster to Optimus rather than killing him. Next is issues 63-65 "Second
-        Generation!" by Simon Furman. In it, Buster is having a nightmare of
-        multiple combiners fighting. Both Optimus and Soundwave believe this to
-        be a message from the Creation Matrix. This issue exists because Hasbro
-        wanted an issue to show off the new special teams assortment of toys,
-        but the comic was a ways away from introducing them. In that sense, the
-        message is not from the Matrix, but in fact from an even higher power
-        speaking through it, The Licensor. Optimus and Buster use a mind-link to
-        enter a shared dream world, while Shockwave watches using the Matrix
-        energy extracting thing to create holograms of the dream somehow. It's
-        not really explained. They dream of the Special Teams and now both the
-        Autobots and Decepticons are trying to make them to get the upper-hand.
-        Soundwave sets up a meeting between Megatron and Shockwave in hopes of
-        creating a combined Decepticon leadership for this new generation. He's
-        eventually able to convince them to stop fighting and work together...
-        for the moment.
-      </p>
-      <p>
-        US issues 17-18 (UK 66-69) is "Return to Cybertron Part" once more by
-        Bob Budiansky. Not a ton relevant here. We learn that on Cybertron, the
-        Decepticons capture and smelt down Transformers to use as raw material
-        for new Transformers. Presumably new Transformers means new bodies for
-        existing minds, considering the lack of Creation Matrix. We also have
-        the first instance of a Space Bridge in the comic, allowing a group of
-        Autobots to come to Earth before it is destroyed. Issue 19 (UK 70-71)
-        "Command Performances!" starts with Optimus introducing Omega Supreme,
-        an Autobot built by Grapple and given life by the Creation Matrix
-        designed to protect the Ark. You may think this goes directly against
-        what Optimus decided in "Crisis of Command!" and you'd be right. The US
-        comic ignores the UK comic, so inconsistences like this do occur. The
-        issue also has Optimus successfully scan Devastator while he's
-        combining, which will be needed to create the Autobot combiners later.
-        Issue 20 (UK 72-73) "Showdown!" has nothing of note for this discussion,
-        which means we've reached the end of this material.
-      </p>
-    </div>
-
-    <h2>Gathered Insight and Outstanding Questions</h2>
-    <div>
-      <p>
-        So, that was probably more than you may have expected. Some of it that I
-        mentioned probably doesn't seem horribly relevant to the topic. To wrap
-        things up, I'm going to try and make a more cleanly digestible summary,
-        split into what I've identified as the major (and highly interconnected)
-        aspects of the Matrix as a concept, each further split into
-        sub-categories.
-      </p>
-      <h3>Source of Transformers Life</h3>
-      <h4>Creation of Life</h4>
-      <p>
-        The Creation Matrix is responsible for creating all Transformers life.
-        What exactly constitutes the "life" of a Transformer?
-      </p>
-      <h4>Manipulation of Metal</h4>
-
-      <h3>Wisdom and Divination</h3>
-      <h4>Divine Source</h4>
-      <h4>Inner World</h4>
-
-      <h3>Symbol of Leadership</h3>
-      <h4>Worthiness</h4>
+      <div class="section" id="Divination" level="3">
+        <h3>Divination</h3>
+        <p>
+          Curiously, the Creation Matrix has only really been used (even if
+          somewhat unintentionally) as a tool of divination by Buster. Although,
+          similarly, its metal manipulation abilities were also only really used
+          by him. Perhaps the interaction of the Matrix with a human brain is
+          more potent and unstable than with a Transformer's. Regardless, we see
+          Buster using the Matrix to achieve a thorough and seamless
+          understanding of the mechanical objects he encounters. Later, after
+          the Matrix is transferred, it leaves behind visions of the Special
+          Teams. These visions seem to be prophetic of a possible future as well
+          as of the mechanisms and design of the new Transformers. Is it
+          actually seeing into the future, or merely simulating how the new
+          designs could work in action? The Matrix then has and can give
+          understanding of mechanical constructs as well as develop entirely new
+          and complex designs. Perhaps with the right raw material and a more
+          potent host interaction (like with Buster), the Matrix could be used
+          to form the body of a new Transformer as well as the mind and spark.
+          It certainly brings questions about the start of the Transformers
+          species. Perhaps it was organic beings that originally used (or even
+          created) the Matrix to design complex machines, manipulate metals to
+          construct them, and imbue them with life.
+        </p>
+      </div>
+      <div class="section" id="Conclusion" level="3">
+        <h3>Conclusion</h3>
+        <p>
+          To summarize, the Creation Matrix is a unique and singular
+          non-physical entity held within a living mind in the form of a
+          computer program. The Matrix is able to manipulate metal, understand
+          and impart understanding of mechanical designs, and create a kind of
+          soul (or spark) made of the same substance as itself that connects
+          with digital minds and robotic bodies. It is the origin of all
+          Transformers life, yet its full power seems to only be present when in
+          use by the human Buster. The Transformers think of it as a sacred and
+          perhaps divine entity, and possession of it is passed down from one
+          Autobot leader to the next. The origin of the Creation Matrix is a
+          complete mystery, and so by extension that of the Transformers as
+          well. The next part of this series will cover the first two seasons of
+          the Sunbow cartoon, which does not feature any "matrix" directly, but
+          does give many interesting ideas regarding the nature of Transformers
+          life. If you have any comments, concerns, questions, things I missed,
+          etc. regarding this or future parts, please contact me via one of my
+          <a href="../../index.html">social links</a>. May your luster never
+          dull, and your wires never cross.
+        </p>
+      </div>
     </div>
   </div>
 </body>
 <footer>
-  <a class="back" href="../../essays.html">Back</a>
+  <a class="top" href="#">Top</a>
 </footer>

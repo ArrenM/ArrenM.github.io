@@ -10,17 +10,10 @@
   --ext-link: #00ffff;
   --font-family: "Arial";
   --font-family-custom: "none";
-  --font-size: 20;
-  --b-color: #ff6050;
 }
 
 * {
   font-family: var(--font-family);
-}
-
-b {
-  color: var(--b-color);
-  font-weight: bolder;
 }
 
 body {
@@ -90,14 +83,25 @@ a[href]:where([href^="https://en.wiktionary.org"]):after {
   background-size: 100%;
 }
 
+/* archive.org link */
+a[href]:where([href^="https://archive.org"]):after {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  content: "";
+  background: url("https://archive.org/favicon.ico") no-repeat;
+  background-size: 100%;
+}
+
 /* mail link */
 a[href]:where([href^="mailto"]):after {
   content: "\2709";
 }
 
-/* a[href]:where([href^="#"]) {
-  color: #00ff00;
-} */
+/* anchor link */
+a[href]:where([href^="#"]) {
+  text-decoration-style: dashed;
+}
 
 nav.topnav {
   margin-bottom: 2%;
@@ -114,7 +118,7 @@ footer {
   font-weight: bolder;
 }
 
-.back {
+.top {
   background-color: var(--main-bg);
 }
 
