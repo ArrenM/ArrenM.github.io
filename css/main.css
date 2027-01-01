@@ -1,11 +1,106 @@
+@font-face {
+  font-family: OpenDyslexic;
+  src: url(../fonts/opendyslexic-0.92/OpenDyslexic-Regular.otf);
+}
+
+:root {
+  --main-bg: #333333;
+  --text-color: white;
+  --int-link: #aaffff;
+  --ext-link: #00ffff;
+  --font-family: "Arial";
+  --font-family-custom: "none";
+}
+
+* {
+  font-family: var(--font-family);
+}
+
 body {
-  background-color: #333333;
-  color: white;
-  font-size: 100%;
+  background-color: var(--main-bg);
+  color: var(--text-color);
+  font-size: var(--font-size);
+}
+
+div {
+  margin-top: 0.5%;
+}
+
+table {
+  font-size: var(--font-size);
+}
+
+button {
+  margin: 0.3%;
 }
 
 a {
-  color: aqua;
+  color: var(--int-link);
+}
+
+/* external links */
+a[href]:not(
+    :where([href^="#"], [href^="javascript:" i], [href^="/"], [href^="."], )
+  ):after {
+  content: " \2197";
+}
+
+a[href]:not(
+    :where([href^="#"], [href^="javascript:" i], [href^="/"], [href^="."])
+  ) {
+  color: var(--ext-link);
+}
+
+/* tfwiki link */
+a[href]:where([href^="https://tfwiki.net"]):after {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  content: "";
+  background: url("https://tfwiki.net/favicon.ico") no-repeat;
+  background-size: 100%;
+}
+
+/* wikipedia link */
+a[href]:where([href^="https://en.wikipedia.org"]):after {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  content: "";
+  background: url("https://www.wikipedia.org/static/favicon/wikipedia.ico")
+    no-repeat;
+  background-size: 100%;
+}
+
+/* wiktionary link */
+a[href]:where([href^="https://en.wiktionary.org"]):after {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  content: "";
+  background: url("https://www.wiktionary.org/static/favicon/wiktionary/en.ico")
+    no-repeat;
+  background-size: 100%;
+}
+
+/* archive.org link */
+a[href]:where([href^="https://archive.org"]):after {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  content: "";
+  background: url("https://archive.org/favicon.ico") no-repeat;
+  background-size: 100%;
+}
+
+/* mail link */
+a[href]:where([href^="mailto"]):after {
+  content: "\2709";
+}
+
+/* anchor link */
+a[href]:where([href^="#"]) {
+  text-decoration-style: dashed;
 }
 
 nav.topnav {
@@ -13,6 +108,21 @@ nav.topnav {
 }
 
 footer {
+  padding-top: 2%;
   position: sticky;
   bottom: 15pt;
+}
+
+.seriesname {
+  font-size: 3em;
+  font-weight: bolder;
+}
+
+.top {
+  background-color: var(--main-bg);
+}
+
+.article {
+  width: 90%;
+  margin: 0 auto;
 }
